@@ -1,0 +1,10 @@
+{
+  "id": "lifein-glass-toggle",
+  "name": "Lifein Glass Toggle",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Adds a ribbon / status-bar button to switch the Lifein theme between eye-friendly glass (sidebars & overlays only) and global glass.",
+  "author": "V-IOLE-T",
+  "authorUrl": "https://github.com/V-IOLE-T",
+  "isDesktopOnly": false
+}

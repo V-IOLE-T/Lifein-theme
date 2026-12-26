@@ -12527,61 +12527,6 @@ body:not(.sidebar-tabs-underline):not(.sidebar-tabs-index):not(.sidebar-tabs-squ
 }
 
 /* ==========================================================================
-   顶部 Vault logo（文件浏览器 Files 列表顶部品牌横幅）
-   --------------------------------------------------------------------------
-   wordmark 图片变量（--lifein-wordmark-dark / -light）定义在前面的
-   「New Tab」区段，两处共用同一份。
-   -------------------------------------------------------------------------- */
-
-body.nav-logo-on:not(.nav-logo-sticky) .workspace-leaf-content[data-type="file-explorer"] .nav-files-container::before {
-  content: "";
-  display: block;
-  height: var(--navlogo-h, 70px);
-  margin: 6px 0 var(--navlogo-gap, 14px);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-  opacity: var(--navlogo-opacity, 1);
-  pointer-events: none;            /* 点击穿透，不挡住列表空白区的点击 */
-}
-/* 深色主题 → lifein-wordmark-dark.svg（薄荷 #18F2B1 + 浅灰） */
-body.nav-logo-on:not(.nav-logo-sticky).theme-dark .workspace-leaf-content[data-type="file-explorer"] .nav-files-container::before {
-  background-image: var(--lifein-wordmark-dark);
-}
-/* 浅色主题 → lifein-wordmark-light.svg（加深薄荷 #0C9A70 + 近黑） */
-body.nav-logo-on:not(.nav-logo-sticky).theme-light .workspace-leaf-content[data-type="file-explorer"] .nav-files-container::before {
-  background-image: var(--lifein-wordmark-light);
-}
-
-body.nav-logo-sticky.nav-logo-on .workspace-leaf-content[data-type="file-explorer"] .nav-header::after {
-  content: "";
-  display: block;
-  align-self: stretch;    /* G1：nav-header 是列向 flex + align-items:center，不撑宽会塌到 0px */
-  height: var(--navlogo-h, 70px);
-  margin: 0 4px var(--navlogo-gap, 14px);   /* G4：上 margin 6→0（A 34→28；28px = 圆点行 hover 展开量，零跳变前提下的下限）*/
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-  opacity: var(--navlogo-opacity, 1);
-  pointer-events: none;            /* 点击穿透，不挡住列表空白区的点击 */
-}
-/* 深色主题 → lifein-wordmark-dark.svg（薄荷 #18F2B1 + 浅灰） */
-body.nav-logo-sticky.nav-logo-on.theme-dark .workspace-leaf-content[data-type="file-explorer"] .nav-header::after {
-  background-image: var(--lifein-wordmark-dark);
-}
-/* 浅色主题 → lifein-wordmark-light.svg（加深薄荷 #0C9A70 + 近黑） */
-body.nav-logo-sticky.nav-logo-on.theme-light .workspace-leaf-content[data-type="file-explorer"] .nav-header::after {
-  background-image: var(--lifein-wordmark-light);
-}
-
-body.nav-logo-sticky.nav-logo-on .workspace-leaf-content[data-type="file-explorer"] .nav-header:first-child {
-  min-height: calc(var(--icon-size, 16px) + 32px + var(--navlogo-h, 70px) + var(--navlogo-gap, 14px) - 6px);
-  justify-content: space-between;
-  padding-bottom: 2px;   /* G4：C1 的 8px → 2px；logo↔列表 = 2px + 滑块 */
-}
-
-
-/* ==========================================================================
    Dataview 样式（表格 / 卡片视图 / 内联列表 / 日历 / 图表容器）
    --------------------------------------------------------------------------
    移植自 Minimal 主题（MIT License · github.com/kepano/obsidian-minimal）
@@ -13257,6 +13202,69 @@ body {
 .markdown-source-view.is-live-preview progress[value="8"]::-webkit-progress-value,
 .markdown-source-view.is-live-preview progress[value="9"]::-webkit-progress-value {
   background-color: var(--color-red);
+}
+
+/* ==========================================================================
+   玻璃模式切换 · 全局玻璃（body.lifein-glass-global）
+   --------------------------------------------------------------------------
+   默认（<body> 上没有 lifein-glass-global 类）保持 Lifein 原设计：玻璃只作用于
+   侧栏、弹窗与浮层，正文区不透明，长时间阅读不累眼。
+   开启 body.lifein-glass-global 后，主区（.mod-root）也铺一层半透明玻璃 +
+   backdrop blur，内部各层背景全部透明，让壁纸透出来；侧栏 / 弹窗 / 浮层不变。
+   按钮由仓库内附带的配套插件 plugin/lifein-glass-toggle 提供（主题 CSS 本身
+   无法响应点击），插件会在 <body> 上切换 .lifein-glass-global 并持久化状态。
+   可调参数：
+     --lifein-global-glass-alpha     主区玻璃不透明度（深色 0.66 / 浅色 0.72）
+     --lifein-global-glass-blur      主区模糊半径（默认跟随面板档 --glass-blur-panel）
+   ========================================================================== */
+
+body.lifein-glass-global {
+  --lifein-global-glass-alpha: 0.66;
+  --lifein-global-glass-bg: color-mix(in srgb,
+      var(--background-primary) calc(var(--lifein-global-glass-alpha) * 100%), transparent);
+  --lifein-global-glass-blur: var(--glass-blur-panel, 24px);
+  --lifein-global-glass-saturate: var(--glass-saturate-panel, 140%);
+}
+body.lifein-glass-global.theme-light { --lifein-global-glass-alpha: 0.72; }
+/* 同时开启「关闭玻璃」时，主区退回实色，避免半透明却没有模糊 */
+body.lifein-glass-global.no-glass { --lifein-global-glass-alpha: 1; }
+
+/* ① 主区整体作为一张玻璃：半透明底 + 背景模糊 + 饱和度提升。
+   !important 用来压过 layout-frame / layout-baseline / app.css 对 .mod-root 的实底。 */
+body.lifein-glass-global:not(.is-mobile) .workspace .workspace-split.mod-root {
+  background-color: var(--lifein-global-glass-bg) !important;
+  -webkit-backdrop-filter: blur(var(--lifein-global-glass-blur)) saturate(var(--lifein-global-glass-saturate));
+  backdrop-filter: blur(var(--lifein-global-glass-blur)) saturate(var(--lifein-global-glass-saturate));
+}
+
+/* ② 主区内部各层全部透明，让 ① 的玻璃透出来（含嵌套分屏、标签条、阅读/编辑视图） */
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-split,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-tabs,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-tab-container,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content > .view-content,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content > .view-content > .markdown-reading-view,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content > .view-content > .markdown-reading-view > .markdown-preview-view,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content > .view-content > .markdown-source-view,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content .markdown-preview-view,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content .markdown-source-view,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .markdown-source-view.mod-cm6 .cm-editor,
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .markdown-source-view.mod-cm6 .cm-scroller {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* ③ 顶部标签条与标题栏跟随主区玻璃，不再叠第二层底色 / 第二重模糊 */
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-tabs:not(.mod-stacked) > .workspace-tab-header-container {
+  background-color: transparent !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+body.lifein-glass-global:not(.is-mobile) .workspace .mod-root .workspace-leaf-content > .view-header {
+  background-color: transparent !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
 }
 
 /* =======================================================================
@@ -14191,66 +14199,6 @@ settings:
         description.zh: 鼠标划过侧边栏的文件夹或文件名时显示底色，与未划过区域区分
         type: class-toggle
         default: true
-    -
-        id: grp-vault-logo
-        title: Top vault logo
-        title.zh: 顶部 Vault logo
-        description: Brand logo banner at the top of the file list; pinned to the top by default (turn off to let it scroll with the list).
-        description.zh: 文件列表顶部的品牌 logo 横幅；默认钉在列表顶部（可关掉让它随列表滚动）。
-        type: heading
-        level: 5
-        collapsed: true
-    -
-        id: nav-logo-on
-        title: Use Lifein vault logo
-        title.zh: 使用 Lifein vault logo
-        description: On = show the Lifein logo above the file list (default); off = restore Obsidian's native look.
-        description.zh: 开 = 在文件列表顶部显示 Lifein logo（默认开启）；关 = 恢复 Obsidian 原生样式。
-        type: class-toggle
-        default: true
-    -
-        id: nav-logo-sticky
-        title: Pin to top
-        title.zh: 固定显示
-        description: On = the logo stays at the top of the file list while the list scrolls, matching the list background (default); off = the logo scrolls with the list.
-        description.zh: 开 = logo 固定在文件列表顶部，列表滚动时它不动、与列表底色天然一致（默认开启）；关 = logo 随列表一起滚动。
-        type: class-toggle
-        default: true
-    -
-        id: navlogo-h
-        title: Logo height
-        title.zh: Logo 高度
-        description: Height of the logo; width scales proportionally from the 436.8:158 ratio, constrained by sidebar width.
-        description.zh: logo 的高度；宽度按 436.8 比 158 自动等比，并受侧栏宽度约束。
-        type: variable-number-slider
-        default: 70
-        min: 12
-        max: 160
-        step: 2
-        format: px
-    -
-        id: navlogo-gap
-        title: Gap to list
-        title.zh: 与列表的间距
-        description: Spacing between the logo and the file list below.
-        description.zh: logo 与下方文件列表之间的间距。
-        type: variable-number-slider
-        default: 14
-        min: 0
-        max: 48
-        step: 1
-        format: px
-    -
-        id: navlogo-opacity
-        title: Opacity
-        title.zh: 不透明度
-        description: Lower it to fade the logo; 1 = fully opaque.
-        description.zh: 想让 logo 淡一点就调小；1 为完全不透明。
-        type: variable-number-slider
-        default: 1
-        min: 0.2
-        max: 1
-        step: 0.05
     -
         id: grp-focus-mode
         title: Focus modes

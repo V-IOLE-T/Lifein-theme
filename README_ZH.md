@@ -16,6 +16,30 @@
 
 ---
 
+## 🍴 本 Fork 的改动（V-IOLE-T/Lifein-theme）
+
+- **移除文件浏览器顶部的 Lifein logo**：删除文件列表上方的品牌横幅及对应的 Style Settings 选项（New Tab 的品牌页保留）。
+- **新增「玻璃模式」切换按钮**：在两种模式间一键切换：
+  - **护眼模式（默认）**：玻璃只作用于侧栏、弹窗与浮层，正文区保持不透明，长时间阅读不累眼；
+  - **全局玻璃**：主区也铺上同款毛玻璃（半透明 + 背景模糊），让背景图 / 壁纸透出来。
+- 按钮由配套插件 [`plugin/lifein-glass-toggle`](./plugin/lifein-glass-toggle) 提供（主题 CSS 本身无法响应点击）。
+
+### 安装
+
+1. 将本仓库的 `theme.css`、`manifest.json` 放进 `<vault>/.obsidian/themes/Lifein/`；
+2. 将 `plugin/lifein-glass-toggle/` 整个文件夹复制到 `<vault>/.obsidian/plugins/`；
+3. 在 Obsidian「设置 → 第三方插件」中启用 **Lifein Glass Toggle**（如列表未显示请重启 Obsidian）。
+
+### 使用
+
+- 左侧 ribbon 的书本 / 星星图标按钮；
+- 状态栏右侧的「玻璃 · 护眼 / 玻璃 · 全局」按钮；
+- 命令面板：`Lifein Glass Toggle: 切换玻璃模式（护眼 / 全局）`（可自行绑定快捷键）。
+
+默认护眼模式，选择会自动保存。全局玻璃下主区不透明度可用 `--lifein-global-glass-alpha` 调整（深色 0.66 / 浅色 0.72）。
+
+---
+
 ## 1 ✨ 核心特性
 
 ### 1.1 🪟 统一的玻璃拟态视觉

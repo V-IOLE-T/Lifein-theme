@@ -1,0 +1,42 @@
+/* Lifein Glass Toggle · 按钮外观（状态栏 / ribbon） */
+
+.lifein-glass-toggle-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  line-height: 1;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.lifein-glass-toggle-status:hover,
+.lifein-glass-toggle-status:focus-visible {
+  background-color: var(--background-modifier-hover);
+  color: var(--text-normal);
+  outline: none;
+}
+
+.lifein-glass-toggle-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--text-faint);
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.lifein-glass-toggle-status.is-global {
+  color: var(--text-normal);
+}
+
+.lifein-glass-toggle-status.is-global .lifein-glass-toggle-dot {
+  background: var(--color-green, #18f2b1);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--color-green, #18f2b1) 60%, transparent);
+}
+
+.lifein-glass-toggle-ribbon.is-global {
+  color: var(--color-green, #18f2b1);
+}

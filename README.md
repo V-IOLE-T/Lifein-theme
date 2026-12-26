@@ -16,6 +16,30 @@
 
 ---
 
+## 🍴 Changes in This Fork (V-IOLE-T/Lifein-theme)
+
+- **Removed the Lifein logo above the file explorer**: the brand banner at the top of the file list and its Style Settings options are gone (the New Tab brand page is kept).
+- **Added a "Glass mode" toggle button** to switch between two modes:
+  - **Eye-friendly (default)**: glass applies only to sidebars, modals, and overlays; the main content area stays opaque for comfortable long reading;
+  - **Global glass**: the main content area also gets the same frosted glass (semi-transparent + backdrop blur), letting the background image / wallpaper show through.
+- The button is provided by the bundled companion plugin [`plugin/lifein-glass-toggle`](./plugin/lifein-glass-toggle) (theme CSS alone cannot handle clicks).
+
+### Install
+
+1. Copy `theme.css` and `manifest.json` from this repo into `<vault>/.obsidian/themes/Lifein/`;
+2. Copy the whole `plugin/lifein-glass-toggle/` folder into `<vault>/.obsidian/plugins/`;
+3. Enable **Lifein Glass Toggle** in Obsidian → Settings → Community plugins (restart Obsidian if it does not appear in the list).
+
+### Usage
+
+- The book / sparkles icon button on the left ribbon;
+- The "玻璃 · 护眼 / 玻璃 · 全局" button on the right side of the status bar;
+- Command palette: `Lifein Glass Toggle: 切换玻璃模式（护眼 / 全局）` (you can bind a hotkey).
+
+Eye-friendly mode is the default, and the choice is saved automatically. In global glass mode, adjust the main pane opacity via `--lifein-global-glass-alpha` (0.66 dark / 0.72 light).
+
+---
+
 ## 1 ✨ Key Features
 
 ### 1.1 🪟 Unified Glassmorphism Visuals
