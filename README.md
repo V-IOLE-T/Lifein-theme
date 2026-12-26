@@ -37,7 +37,7 @@
 - The "玻璃 · 护眼 / 玻璃 · 全局" button on the right side of the status bar;
 - Command palette: `Lifein Glass Toggle: 切换玻璃模式（护眼 / 全局）` (you can bind a hotkey).
 
-Eye-friendly mode is the default, and the choice is saved automatically. In global glass mode, adjust the main pane opacity via `--lifein-global-glass-alpha` (0.66 dark / 0.72 light).
+Eye-friendly mode is the default, and the choice is saved automatically. Global glass shares the **same glass tokens** as the left/right sidebars and ribbon, so everything stays in sync: adjusting "玻璃不透明度" (glass opacity), "模糊强度" (blur), or "色彩饱和增强" (saturation) in Style Settings changes the sidebars, ribbon, and main pane together (the main pane no longer has its own hardcoded opacity; raise the glass opacity slider if you want it more solid).
 
 ---
 

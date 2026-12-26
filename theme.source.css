@@ -6138,6 +6138,14 @@ body {
     --glass-field-tint-layer: color-mix(in srgb,
         var(--glass-field-tint, white) calc(var(--glass-field) * 100%), transparent);
 
+    /* 面板档玻璃（侧栏三面板 / ribbon / 全局玻璃主区）不再写死 24px / 140%，
+       改为跟随 Style Settings 的「模糊强度」「色彩饱和增强」两个滑块
+       （它们写的是 body 上的 --glass-blur / --glass-saturate）。
+       必须声明在 body：Style Settings 把用户值写在 body 上，若在 :root 里
+       写 var(--glass-blur) 会永远读到 :root 基准值，滑块失效。 */
+    --glass-blur-panel: var(--glass-blur, 20px);
+    --glass-saturate-panel: var(--glass-saturate, 150%);
+
 }
 
 
@@ -10342,9 +10350,20 @@ body:not(.is-phone) .workspace-leaf.mod-active .search-result-file-match.has-foc
   border-bottom: 1px solid var(--background-modifier-border);
 }
 
-/* 暗玻璃表面色：停靠态与悬浮态共用同一变量（仿 baseline 单一来源），主题分色 */
-body.theme-dark  { --sidedock-glass-bg: rgba(15, 18, 25, 0.55); }
-body.theme-light { --sidedock-glass-bg: rgba(255, 255, 255, 0.55); }
+/* 暗玻璃表面色：停靠态、ribbon、全局玻璃主区共用同一变量（仿 baseline 单一来源）。
+   底色沿用原暗玻璃色（深色 #0f1219 / 浅色 #ffffff），不透明度改由
+   Style Settings「玻璃不透明度」滑块派生的 --glass-panel 驱动 —— 与设置面板
+   同一个旋钮。用户拖动滑块时，左右侧栏、ribbon 与全局玻璃主区一起变化。
+   （--panel-glass-surface 是统一的面板玻璃表面：侧栏经 --sidedock-glass-bg 使用，
+   全局玻璃主区直接使用；baseline 布局仍可用更高特异度覆盖 --sidedock-glass-bg 为实底。） */
+body { --glass-panel-tint: #0f1219; }
+body.theme-light { --glass-panel-tint: #ffffff; }
+body {
+  --panel-glass-surface: color-mix(in srgb,
+      var(--glass-panel-tint) calc(var(--glass-panel) * 100%), transparent);
+}
+body.theme-dark  { --sidedock-glass-bg: var(--panel-glass-surface); }
+body.theme-light { --sidedock-glass-bg: var(--panel-glass-surface); }
 
 /* ============================================================================
    美化 · 三面板暗玻璃（常驻展开态 / 停靠态）
@@ -11289,9 +11308,17 @@ body.layout-baseline:not(.is-mobile):is(.mod-windows, .mod-linux) .mod-sidedock 
 body.layout-frame:not(.is-mobile) .workspace {
   padding: 8px; gap: 4px
 }
+body.layout-frame:not(.is-mobile) .workspace-split {
+  background-color: var(--background-primary) !important
+}
+/* ribbon 不再写实色：让「三面板暗玻璃」规则给它铺 --sidedock-glass-bg + 模糊，
+   与左右侧栏 / 全局玻璃主区同一套玻璃（此前这里的 !important 特异度高于
+   .theme-dark .workspace-ribbon，把 ribbon 盖成了实底 --background-primary）。
+   ⚠️ 选择器不要加 :not(.is-sidedock-collapsed) —— 那会把特异度抬到 (0,4,1)，
+   反过来盖过侧栏玻璃规则 (0,4,0)，左右侧栏会一起退化成实底。 */
 body.layout-frame:not(.is-mobile) .workspace-ribbon,
 body.layout-frame:not(.is-mobile) .workspace-split {
-  background-color: var(--background-primary) !important; border-radius: var(--radius-window, var(--radius-m)); border: var(--divider-width) solid var(--background-modifier-border)
+  border-radius: var(--radius-window, var(--radius-m)); border: var(--divider-width) solid var(--background-modifier-border)
 }
 body.layout-frame:not(.is-mobile) .workspace-ribbon:not(.is-collapsed) {
   padding-left: 4px
@@ -13209,25 +13236,23 @@ body {
    --------------------------------------------------------------------------
    默认（<body> 上没有 lifein-glass-global 类）保持 Lifein 原设计：玻璃只作用于
    侧栏、弹窗与浮层，正文区不透明，长时间阅读不累眼。
-   开启 body.lifein-glass-global 后，主区（.mod-root）也铺一层半透明玻璃 +
-   backdrop blur，内部各层背景全部透明，让壁纸透出来；侧栏 / 弹窗 / 浮层不变。
+   开启 body.lifein-glass-global 后，主区（.mod-root）铺上与侧栏同源的面板玻璃，
+   内部各层背景全部透明，让壁纸透出来。
+   ★ 与侧栏完全同步（不再用独立的写死参数）：
+     · 表面色 = --panel-glass-surface（与 --sidedock-glass-bg 同源），
+       不透明度由 Style Settings「玻璃不透明度」滑块 → --glass-panel 驱动；
+     · 模糊 / 饱和度 = --glass-blur-panel / --glass-saturate-panel，
+       由「模糊强度」「色彩饱和增强」滑块驱动。
+     在 Style Settings 里调玻璃，左右侧栏、ribbon 与主区一起变化。
    按钮由仓库内附带的配套插件 plugin/lifein-glass-toggle 提供（主题 CSS 本身
    无法响应点击），插件会在 <body> 上切换 .lifein-glass-global 并持久化状态。
-   可调参数：
-     --lifein-global-glass-alpha     主区玻璃不透明度（深色 0.66 / 浅色 0.72）
-     --lifein-global-glass-blur      主区模糊半径（默认跟随面板档 --glass-blur-panel）
    ========================================================================== */
 
 body.lifein-glass-global {
-  --lifein-global-glass-alpha: 0.66;
-  --lifein-global-glass-bg: color-mix(in srgb,
-      var(--background-primary) calc(var(--lifein-global-glass-alpha) * 100%), transparent);
-  --lifein-global-glass-blur: var(--glass-blur-panel, 24px);
-  --lifein-global-glass-saturate: var(--glass-saturate-panel, 140%);
+  --lifein-global-glass-bg: var(--panel-glass-surface);
+  --lifein-global-glass-blur: var(--glass-blur-panel, 20px);
+  --lifein-global-glass-saturate: var(--glass-saturate-panel, 150%);
 }
-body.lifein-glass-global.theme-light { --lifein-global-glass-alpha: 0.72; }
-/* 同时开启「关闭玻璃」时，主区退回实色，避免半透明却没有模糊 */
-body.lifein-glass-global.no-glass { --lifein-global-glass-alpha: 1; }
 
 /* ① 主区整体作为一张玻璃：半透明底 + 背景模糊 + 饱和度提升。
    !important 用来压过 layout-frame / layout-baseline / app.css 对 .mod-root 的实底。 */
