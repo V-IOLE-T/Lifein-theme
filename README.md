@@ -19,6 +19,7 @@
 ## 🍴 Changes in This Fork (V-IOLE-T/Lifein-theme)
 
 - **Removed the Lifein logo above the file explorer**: the brand banner at the top of the file list and its Style Settings options are gone (the New Tab brand page is kept).
+- **Style Settings fully localized to Chinese**: group headings, setting titles, descriptions, and dropdown options in both the theme and plugin-style blocks are now Chinese.
 - **Added a "Glass mode" toggle button** to switch between two modes:
   - **Eye-friendly (default)**: glass applies only to sidebars, modals, and overlays; the main content area stays opaque for comfortable long reading;
   - **Global glass**: the main content area also gets the same frosted glass (semi-transparent + backdrop blur), letting the background image / wallpaper show through.

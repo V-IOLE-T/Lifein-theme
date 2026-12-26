@@ -13287,119 +13287,107 @@ id: lifein-theme
 settings:
     -
         id: grp-colors-theme
-        title: Colors & theme
-        title.zh: 配色与主题
-        description: Color schemes, light/dark and background, base colors, plus radius, motion, glass, and shadow for the overall look.
-        description.zh: 配色方案 / 明暗与背景 / 基准色，以及圆角、动效、玻璃与阴影等整体观感。
+        title: 配色与主题
+        description: 配色方案 / 明暗与背景 / 基准色，以及圆角、动效、玻璃与阴影等整体观感。
         type: heading
         level: 2
         collapsed: true
     -
         id: grp-scheme
-        title: Color schemes
-        title.zh: 配色方案
+        title: 配色方案
         type: heading
         level: 3
     -
         id: scheme-light
-        title: Light scheme
-        title.zh: 亮色方案
-        description: The color scheme used in light mode. If you have explicitly picked a color under Settings → Appearance → Accent color, that choice takes priority and the scheme steps aside.
-        description.zh: 亮色模式使用的配色方案。若你在「设置 → 外观 → 强调色」里显式选过颜色，那个选择优先、方案自动让位。
+        title: 亮色方案
+        description: 亮色模式使用的配色方案。若你在「设置 → 外观 → 强调色」里显式选过颜色，那个选择优先、方案自动让位。
         type: class-select
         allowEmpty: false
         default: scheme-l-follow
         options:
             -
-                label: 跟随强调色 · Follow
+                label: 跟随强调色
                 value: scheme-l-follow
             -
-                label: 素白 · Paper
+                label: 素白
                 value: scheme-l-paper
             -
-                label: 暖砂 · Sand
+                label: 暖砂
                 value: scheme-l-sand
             -
-                label: 森野 · Forest
+                label: 森野
                 value: scheme-l-forest
             -
-                label: 青碧 · Teal
+                label: 青碧
                 value: scheme-l-teal
             -
-                label: 靛蓝 · Indigo
+                label: 靛蓝
                 value: scheme-l-indigo
             -
-                label: 墨玉 · Ink
+                label: 墨玉
                 value: scheme-l-ink
             -
-                label: 玫红 · Rose
+                label: 玫红
                 value: scheme-l-rose
             -
-                label: 石墨 · Graphite
+                label: 石墨
                 value: scheme-l-graphite
             -
-                label: 纯黑 · AMOLED
+                label: 纯黑（AMOLED）
                 value: scheme-l-amoled
     -
         id: scheme-dark
-        title: Dark scheme
-        title.zh: 暗色方案
-        description: The color scheme used in dark mode. Scope is the same as Light scheme.
-        description.zh: 暗色模式使用的配色方案。方案作用范围同「亮色方案」。
+        title: 暗色方案
+        description: 暗色模式使用的配色方案。方案作用范围同「亮色方案」。
         type: class-select
         allowEmpty: false
         default: scheme-d-follow
         options:
             -
-                label: 跟随强调色 · Follow
+                label: 跟随强调色
                 value: scheme-d-follow
             -
-                label: 素白 · Paper
+                label: 素白
                 value: scheme-d-paper
             -
-                label: 暖砂 · Sand
+                label: 暖砂
                 value: scheme-d-sand
             -
-                label: 森野 · Forest
+                label: 森野
                 value: scheme-d-forest
             -
-                label: 青碧 · Teal
+                label: 青碧
                 value: scheme-d-teal
             -
-                label: 靛蓝 · Indigo
+                label: 靛蓝
                 value: scheme-d-indigo
             -
-                label: 墨玉 · Ink
+                label: 墨玉
                 value: scheme-d-ink
             -
-                label: 玫红 · Rose
+                label: 玫红
                 value: scheme-d-rose
             -
-                label: 石墨 · Graphite
+                label: 石墨
                 value: scheme-d-graphite
             -
-                label: 纯黑 · AMOLED
+                label: 纯黑（AMOLED）
                 value: scheme-d-amoled
     -
         id: grp-bg-text
-        title: Light, dark & background
-        title.zh: 明暗与背景
+        title: 明暗与背景
         type: heading
         level: 3
     -
         id: palette-sidebar-only
-        title: Apply theme colors to sidebar only
-        title.zh: 仅侧栏应用主题配色
-        description: Theme colors normally apply to the whole interface (editor, sidebar, modals, settings). Turn this on and the editor, modals, and settings fall back to Obsidian's default colors, while the sidebar keeps the Lifein look.
-        description.zh: 主题配色默认作用于整个界面（主编辑区 + 侧栏 + 弹窗 + 设置面板）。开启本项后主编辑区、弹窗、设置面板退回 Obsidian 默认配色，只有侧栏保持 Lifein 观感。
+        title: 仅侧栏应用主题配色
+        description: 主题配色默认作用于整个界面（主编辑区 + 侧栏 + 弹窗 + 设置面板）。开启本项后主编辑区、弹窗、设置面板退回 Obsidian 默认配色，只有侧栏保持 Lifein 观感。
         type: class-toggle
         default: false
     -
         id: bg-lift
-        title: Background lift
-        title.zh: 背景亮度
-        description: Raises or lowers the brightness of interface backgrounds without changing hue. Negative = darker, 0 = theme default, positive = brighter.
-        description.zh: 整体抬高或压低界面背景的明暗，色相不变。负 = 更沉，0 = 主题默认，正 = 更亮。
+        title: 背景亮度
+        description: 整体抬高或压低界面背景的明暗，色相不变。负 = 更沉，0 = 主题默认，正 = 更亮。
         type: variable-number-slider
         default: 0
         min: -0.05
@@ -13407,10 +13395,8 @@ settings:
         step: 0.005
     -
         id: text-contrast
-        title: Text contrast
-        title.zh: 文字对比度
-        description: "Widens the gap between secondary/muted text and primary text: secondary text gets darker in light mode and lighter in dark mode. 0 = theme default. Placeholder text in search and input fields (\"Search...\") follows this slider too — raise it if placeholders look too faint."
-        description.zh: 调大让次要 / 弱化文字与主文字的差距更明显：亮色模式下次要文字更暗，暗色模式下更亮。0 = 主题默认。搜索框 / 输入框的提示文字（"搜索…"）也跟着这个滑块走 —— 觉得提示太淡就往大调。
+        title: 文字对比度
+        description: 调大让次要 / 弱化文字与主文字的差距更明显：亮色模式下次要文字更暗，暗色模式下更亮。0 = 主题默认。搜索框 / 输入框的提示文字（"搜索…"）也跟着这个滑块走 —— 觉得提示太淡就往大调。
         type: variable-number-slider
         default: 0
         min: 0
@@ -13418,84 +13404,70 @@ settings:
         step: 0.01
     -
         id: surface-gap-scale
-        title: Surface separation
-        title.zh: 层级强度
-        description: How much separation there is between background and sidebar layers. "Standard" keeps the scheme as designed.
-        description.zh: 背景与侧栏的层次差有多大。「标准」= 保持方案原样。
+        title: 层级强度
+        description: 背景与侧栏的层次差有多大。「标准」= 保持方案原样。
         type: class-select
         allowEmpty: false
         default: gap-scale-standard
         options:
             -
-                label: 扁平 · Flat
+                label: 扁平
                 value: gap-scale-flat
             -
-                label: 标准 · Standard
+                label: 标准
                 value: gap-scale-standard
             -
-                label: 分明 · Defined
+                label: 分明
                 value: gap-scale-strong
             -
-                label: 强烈 · Strong
+                label: 强烈
                 value: gap-scale-max
     -
         id: grp-semantic-colors
-        title: Base colors
-        title.zh: 基准色
+        title: 基准色
         type: heading
         level: 3
     -
         id: color-green-solid
-        title: Base green
-        title.zh: 基准绿
-        description: Task checkboxes, the selected row in the command palette, table zebra stripes, and green text in notes.
-        description.zh: 任务复选框、命令面板选中行、表格斑马纹与正文里的绿色。
+        title: 基准绿
+        description: 任务复选框、命令面板选中行、表格斑马纹与正文里的绿色。
         type: variable-themed-color
         format: hex
         default-light: "#34c759"
         default-dark: "#30d158"
     -
         id: color-red-solid
-        title: Base red
-        title.zh: 基准红
-        description: Delete buttons, due markers, error messages, and the "important !" task checkbox.
-        description.zh: 删除按钮、到期标记、错误提示、任务复选框「重要 !」等红色。
+        title: 基准红
+        description: 删除按钮、到期标记、错误提示、任务复选框「重要 !」等红色。
         type: variable-themed-color
         format: hex
         default-light: "#ff383c"
         default-dark: "#ff4245"
     -
         id: color-blue-solid
-        title: Base blue
-        title.zh: 基准蓝
-        description: Links, the icon background in settings, and the "waiting / forwarded >" task checkbox.
-        description.zh: 链接、设置侧栏图标底色、任务复选框「等待/转发 >」等蓝色。
+        title: 基准蓝
+        description: 链接、设置侧栏图标底色、任务复选框「等待/转发 >」等蓝色。
         type: variable-themed-color
         format: hex
         default-light: "#0088ff"
         default-dark: "#0091ff"
     -
         id: color-yellow-solid
-        title: Base yellow
-        title.zh: 基准黄
-        description: The amber color of the "question ?" task checkbox.
-        description.zh: 任务复选框「有疑问 ?」的琥珀色。
+        title: 基准黄
+        description: 任务复选框「有疑问 ?」的琥珀色。
         type: variable-themed-color
         format: hex
         default-light: "#e8a826"
         default-dark: "#e8a826"
     -
         id: grp-visual-radius
-        title: Corner radius
-        title.zh: 圆角
+        title: 圆角
         type: heading
         level: 3
     -
         id: radius-modifier
-        title: Radius scale
-        title.zh: 圆角缩放
-        description: "Global corner-radius multiplier. 1 = theme default, 0 = fully square, above 1 = rounder. Scales every radius together: sidebar, modals, buttons, cards, code blocks."
-        description.zh: 全局圆角倍数。1 = 主题默认，0 = 全部直角，大于 1 更圆润。侧栏、弹窗、按钮、卡片、代码块等所有圆角一起缩放。
+        title: 圆角缩放
+        description: 全局圆角倍数。1 = 主题默认，0 = 全部直角，大于 1 更圆润。侧栏、弹窗、按钮、卡片、代码块等所有圆角一起缩放。
         type: variable-number-slider
         default: 1
         min: 0
@@ -13503,16 +13475,13 @@ settings:
         step: 0.05
     -
         id: grp-visual-motion
-        title: Motion
-        title.zh: 动效
+        title: 动效
         type: heading
         level: 3
     -
         id: anim-speed-modifier
-        title: Animation duration
-        title.zh: 动效时长
-        description: Global animation-duration multiplier. 1 = theme default, below 1 = snappier, above 1 = slower, 0 = nearly instant.
-        description.zh: 全局动画时长倍数。1 = 主题默认，小于 1 更轻快，大于 1 更舒缓，0 = 几乎瞬时完成。
+        title: 动效时长
+        description: 全局动画时长倍数。1 = 主题默认，小于 1 更轻快，大于 1 更舒缓，0 = 几乎瞬时完成。
         type: variable-number-slider
         default: 1
         min: 0
@@ -13520,45 +13489,35 @@ settings:
         step: 0.05
     -
         id: reduce-motion
-        title: Reduce motion
-        title.zh: 减少动效
-        description: Turns off interface transitions and animations (hover, expand, fade-in). Friendlier on low-end machines and for motion sensitivity.
-        description.zh: 关闭界面过渡与动画（悬停、展开、淡入等）。对低配机器与晕动敏感更友好。
+        title: 减少动效
+        description: 关闭界面过渡与动画（悬停、展开、淡入等）。对低配机器与晕动敏感更友好。
         type: class-toggle
         default: false
     -
         id: grp-visual-glass
-        title: Glass effect
-        title.zh: 玻璃效果
+        title: 玻璃效果
         type: heading
         level: 3
     -
         id: glass-info
-        title: Prerequisite
-        title.zh: 使用前提
-        description: Glass in the settings panel requires turning off Settings → Interface → Open settings in a new window. If settings open in a separate window there is nothing behind them to blur, so glass cannot work.
-        description.zh: 设置面板的玻璃效果，需先关闭「设置 → 界面 → 在新窗口中打开设置」。因为设置面板若开在独立窗口里，背后没有任何东西可供虚化，玻璃效果无法成立。
+        title: 使用前提
+        description: 设置面板的玻璃效果，需先关闭「设置 → 界面 → 在新窗口中打开设置」。因为设置面板若开在独立窗口里，背后没有任何东西可供虚化，玻璃效果无法成立。
         type: info-text
     -
         id: no-glass
-        title: Disable glass (solid colors)
-        title.zh: 关闭玻璃效果（纯实色）
-        description: All panels become solid with no background blur — saves power and suits low-end machines. The opacity and blur sliders below are temporarily inactive.
-        description.zh: 开启后所有面板走纯实色、不做背景模糊，省电且对低配机器友好。下面的浓度与模糊旋钮会暂时失效。
+        title: 关闭玻璃效果（纯实色）
+        description: 开启后所有面板走纯实色、不做背景模糊，省电且对低配机器友好。下面的浓度与模糊旋钮会暂时失效。
         type: class-toggle
         default: false
     -
         id: grp-opacity
-        title: Opacity
-        title.zh: 透明度
+        title: 透明度
         type: heading
         level: 3
     -
         id: glass-panel-alpha
-        title: Glass opacity
-        title.zh: 玻璃不透明度
-        description: Opacity of the panel body. Lower = more transparent; below 0.30, text starts to look mushy over images.
-        description.zh: 面板主体的不透明度。越小越透明；低于 0.30 后，背景有图时文字会开始发虚。
+        title: 玻璃不透明度
+        description: 面板主体的不透明度。越小越透明；低于 0.30 后，背景有图时文字会开始发虚。
         type: variable-number-slider
         default: 0.52
         min: 0
@@ -13566,10 +13525,8 @@ settings:
         step: 0.02
     -
         id: glass-scrim-alpha
-        title: Backdrop dimming
-        title.zh: 背景压暗
-        description: Density of the dark scrim behind modals. Lower = the note behind stays clearer.
-        description.zh: 弹窗背后那层黑色遮罩的浓度。越小，背后的笔记越清晰。
+        title: 背景压暗
+        description: 弹窗背后那层黑色遮罩的浓度。越小，背后的笔记越清晰。
         type: variable-number-slider
         default: 0.22
         min: 0
@@ -13577,10 +13534,8 @@ settings:
         step: 0.02
     -
         id: glass-layer-alpha
-        title: Inner layer lift
-        title.zh: 内部层级提亮
-        description: Strength of inner elements (settings cards, search and input backgrounds) relative to the outer layer. Affects backgrounds only, never text color. In dark mode it lightens, in light mode it darkens — both directions make inner surfaces stand out. 0 = flush with the outer layer; 0.02–0.08 recommended in dark mode. To adjust text brightness in search fields, use Text contrast above.
-        description.zh: 内层元素（设置面板卡片 + 搜索框 / 输入框的底色）相对外层的强度。只影响背景，不影响任何文字颜色。深色模式下表现为提亮，浅色模式下表现为加深 —— 两个方向都是让内层更明显。0 = 与外层齐平，深色建议 0.02 – 0.08。要调搜索框里的文字亮度，请用上面的「文字对比度」。
+        title: 内部层级提亮
+        description: 内层元素（设置面板卡片 + 搜索框 / 输入框的底色）相对外层的强度。只影响背景，不影响任何文字颜色。深色模式下表现为提亮，浅色模式下表现为加深 —— 两个方向都是让内层更明显。0 = 与外层齐平，深色建议 0.02 – 0.08。要调搜索框里的文字亮度，请用上面的「文字对比度」。
         type: variable-number-slider
         default: 0.04
         min: 0
@@ -13588,16 +13543,13 @@ settings:
         step: 0.01
     -
         id: grp-blur-color
-        title: Blur & saturation
-        title.zh: 模糊与色彩
+        title: 模糊与色彩
         type: heading
         level: 3
     -
         id: glass-blur
-        title: Blur strength
-        title.zh: 模糊强度
-        description: Higher = frostier; lower = more of the note structure shows through.
-        description.zh: 越大越"磨砂"；越小越能看出背后笔记的结构。
+        title: 模糊强度
+        description: 越大越"磨砂"；越小越能看出背后笔记的结构。
         type: variable-number-slider
         default: 20
         min: 0
@@ -13606,10 +13558,8 @@ settings:
         format: px
     -
         id: glass-saturate
-        title: Saturation boost
-        title.zh: 色彩饱和增强
-        description: Makes colors seen through the glass more vivid. 100% = no boost.
-        description.zh: 让透过玻璃的颜色更鲜艳。100% 表示不增强。
+        title: 色彩饱和增强
+        description: 让透过玻璃的颜色更鲜艳。100% 表示不增强。
         type: variable-number-slider
         default: 150
         min: 100
@@ -13618,178 +13568,156 @@ settings:
         format: "%"
     -
         id: grp-visual-shadow
-        title: Shadows
-        title.zh: 阴影
+        title: 阴影
         type: heading
         level: 3
     -
         id: shadow-level
-        title: Shadow strength
-        title.zh: 阴影强度
-        description: Strength of drop shadows. Soft keeps only a 1px hairline (Lifein uses it to separate layers, not as a shadow); None removes even that.
-        description.zh: 投影的强弱。轻档只保留 1px 发丝描边（Lifein 用它做层级分隔，不是投影），无档连描边也去掉。
+        title: 阴影强度
+        description: 投影的强弱。轻档只保留 1px 发丝描边（Lifein 用它做层级分隔，不是投影），无档连描边也去掉。
         type: class-select
         default: shadow-level-std
         options:
             -
-                label: 标准 · Standard
+                label: 标准
                 value: shadow-level-std
             -
-                label: 轻 · Soft
+                label: 轻
                 value: shadow-level-soft
             -
-                label: 无 · None
+                label: 无
                 value: shadow-level-none
     -
         id: grp-layout-nav
-        title: Layout & navigation
-        title.zh: 界面布局与导航
-        description: Title bar, status bar, banner, sidebar, workspace layout, and sidebar hover behavior.
-        description.zh: 标题栏 / 状态栏 / Banner / 侧边栏 / 工作区布局，以及侧边栏的悬停展开行为。
+        title: 界面布局与导航
+        description: 标题栏 / 状态栏 / Banner / 侧边栏 / 工作区布局，以及侧边栏的悬停展开行为。
         type: heading
         level: 2
         collapsed: true
     -
         id: lifein-workspace-layout-heading
-        title: Workspace layout
-        title.zh: Workspace 布局
-        description: "Shape of the workspace: flush editor / carded panels / inset window with border. Colors, radius, and shadows come from other settings; fine-tuning for Cards lives under Card Layout below."
-        description.zh: 选择工作区布局的形状：主区贴底 / 面板卡片化 / 窗口内缩加描边。颜色、圆角与阴影由主题其他设置决定；Cards 形状的细调在下方 Card Layout。
+        title: Workspace 布局
+        description: 选择工作区布局的形状：主区贴底 / 面板卡片化 / 窗口内缩加描边。颜色、圆角与阴影由主题其他设置决定；Cards 形状的细调在下方 Card Layout。
         type: heading
         level: 3
         collapsed: true
     -
         id: layout-style
-        title: Layout
-        title.zh: 布局
-        description: "Default: no layout applied (looks like Obsidian before the theme); Baseline: mirrors the Baseline theme's shell — 48px header, 48px ribbon with square icons, solid (non-glass) sidebars and title bar, tabs with rounded top corners, 8px gaps between panels; Cards: sidebar and editor become separate rounded cards; Frame: window inset with a border on each block."
-        description.zh: Default：不应用任何布局方案，保持 Obsidian 原生面板排布（安装主题前的观感）；Baseline：对齐 Baseline 主题的外壳——48px 行高、48px ribbon + 方形图标、侧栏与标题栏为实底（无玻璃）、标签上圆下方、面板间 8px 间隙；Cards：侧栏与主区各自独立成圆角卡片；Frame：窗口内缩，每块加描边。
+        title: 布局
+        description: Default：不应用任何布局方案，保持 Obsidian 原生面板排布（安装主题前的观感）；Baseline：对齐 Baseline 主题的外壳——48px 行高、48px ribbon + 方形图标、侧栏与标题栏为实底（无玻璃）、标签上圆下方、面板间 8px 间隙；Cards：侧栏与主区各自独立成圆角卡片；Frame：窗口内缩，每块加描边。
         type: class-select
         allowEmpty: false
         default: layout-baseline
         options:
             -
-                label: Default 默认
+                label: 默认（原生）
                 value: none
             -
-                label: Baseline
+                label: 基线风格
                 value: layout-baseline
             -
-                label: Cards
+                label: 卡片布局
                 value: anp-card-layout
             -
-                label: Frame
+                label: 边框布局
                 value: layout-frame
     -
       id: anp-card-layout-card
-      title: Card Layout
-      description: Card layout
-      description.zh: 卡片布局
+      title: 卡片布局
+      description: 卡片布局
       type: heading
       level: 4
       collapsed: true
     -
       id: left-icon-background
-      title: Icon background in left sidebar
-      title.zh: 开启左侧图标背景颜色
-      description: Background color behind folder icons in the left sidebar, so they stay legible over busy backgrounds.
-      description.zh: 左侧边栏的文件夹等图标背景颜色，防止因背景太花而看不清
+      title: 开启左侧图标背景颜色
+      description: 左侧边栏的文件夹等图标背景颜色，防止因背景太花而看不清
       type: class-toggle
       default: true
     -
       id: card-gap-hover
-      title: Hide icons between cards on hover
-      title.zh: 卡片之间的图标悬浮隐藏
+      title: 卡片之间的图标悬浮隐藏
       type: class-toggle
       default: true
     -
       id: anp-card-radius
-      title: Card radius
+      title: 卡片圆角
       type: variable-number
       default: 16
       format: px
     -
       id: anp-card-layout-padding
-      title: Card padding
+      title: 卡片内边距
       type: variable-number
       default: 10
       format: px
     -
       id: anp-card-header-left-padding
-      title: Tab left padding
+      title: 标签左内边距
       type: variable-number
       default: 20
       format: px
     -
       id: anp-card-border-alpha
-      title: Card border strength
-      title.zh: 卡片描边浓度
-      description: 0 = no border; 12 = soft hairline (default); higher = more visible.
-      description.zh: 0 = 完全无边框；12 = 柔和细边（默认）；数值越大边越明显
+      title: 卡片描边浓度
+      description: 0 = 完全无边框；12 = 柔和细边（默认）；数值越大边越明显
       type: variable-number
       default: 12
     -
       id: anp-card-shadows
-      title: Enable shadows
+      title: 启用阴影
       type: class-toggle
       default: true
     -
       id: anp-card-layout-actions
-      title: Enable card format for actions
+      title: 操作按钮使用卡片样式
       type: class-toggle
       default: false
     -
       id: anp-card-layout-filebrowser
-      title: Enable card format for file browser
+      title: 文件浏览器使用卡片样式
       type: class-toggle
       default: false
     -
         id: grp-tab
-        title: Tab
-        title.zh: Tab
+        title: 标签页
         type: heading
         level: 3
         collapsed: true
     -
         id: grp-tab-style
-        title: Tab style
-        title.zh: Tab style
-        description: "Appearance of the tab bar above the editor (adapted from Minimal): five variants — index card, modern, square, underline — with adjustable radius and underline weight."
-        description.zh: 主工作区顶部标签栏的外观（融合自 Minimal 主题）：索引卡 / 现代 / 方角 / 下划线共 5 种，并可细调圆角与下划线粗细。
+        title: 标签页样式
+        description: 主工作区顶部标签栏的外观（融合自 Minimal 主题）：索引卡 / 现代 / 方角 / 下划线共 5 种，并可细调圆角与下划线粗细。
         type: heading
         level: 4
         collapsed: true
     -
         id: tabs-style
-        title: Tab style
-        title.zh: 标签样式
-        description: Index round / Index square / Modern flat / Square compact / Underline.
-        description.zh: Index round 圆角索引卡 / Index square 方角索引卡 / Modern 现代扁平 / Square 方角紧凑 / Underline 下划线。
+        title: 标签样式
+        description: Index round 圆角索引卡 / Index square 方角索引卡 / Modern 现代扁平 / Square 方角紧凑 / Underline 下划线。
         type: class-select
         allowEmpty: false
         default: tabs-default
         options:
             -
-                label: Index round
+                label: 圆角索引卡
                 value: tabs-default
             -
-                label: Index square
+                label: 方角索引卡
                 value: tabs-square
             -
-                label: Modern
+                label: 现代扁平
                 value: tabs-modern
             -
-                label: Square
+                label: 方角紧凑
                 value: tabs-plain-square
             -
-                label: Underline
+                label: 下划线
                 value: tabs-underline
     -
         id: tab-roundness
-        title: Index round radius
-        title.zh: Index round 圆角
-        description: Corner radius of Index round tabs. Square variants are fixed at 0 and Modern at 5px, unaffected by this setting.
-        description.zh: Index round 标签的圆角大小。方角类变体固定为 0、Modern 固定 5px，不受此项影响。
+        title: Index round 圆角
+        description: Index round 标签的圆角大小。方角类变体固定为 0、Modern 固定 5px，不受此项影响。
         type: variable-number-slider
         default: 8
         min: 0
@@ -13798,10 +13726,8 @@ settings:
         format: px
     -
         id: tab-underline-thickness
-        title: Underline thickness
-        title.zh: Underline 粗细
-        description: Thickness of the underline in the Underline variant (accent color when active, gray on hover). Affects the underline only.
-        description.zh: Underline 变体下划线的粗细（激活项为强调色、悬停为灰色）。只影响下划线本身。
+        title: Underline 粗细
+        description: Underline 变体下划线的粗细（激活项为强调色、悬停为灰色）。只影响下划线本身。
         type: variable-number-slider
         default: 2
         min: 1
@@ -13810,10 +13736,8 @@ settings:
         format: px
     -
         id: main-tab-width
-        title: Tab width
-        title.zh: 标签页宽度
-        description: Width of a document tab in the main area; tabs shrink when the bar is full. Obsidian's own default is 200px; Lifein ships 110px for a compact tab bar.
-        description.zh: 主区文档标签页的宽度；标签条放不下时自动收窄。Obsidian 原生默认 200px；Lifein 默认 110px（紧凑标签栏）。
+        title: 标签页宽度
+        description: 主区文档标签页的宽度；标签条放不下时自动收窄。Obsidian 原生默认 200px；Lifein 默认 110px（紧凑标签栏）。
         type: variable-number-slider
         default: 110
         min: 80
@@ -13822,10 +13746,8 @@ settings:
         format: px
     -
         id: baseline-tab-gap
-        title: Tab top gap (Baseline layout)
-        title.zh: 标签顶部间隙（Baseline 布局）
-        description: Space between the top of the 48px tab bar and the tabs in the Baseline layout; smaller means taller tabs (12px gives 32px tabs, 4px gives 40px). Other layouts are unaffected.
-        description.zh: Baseline 布局下 48px 标签条顶部到标签之间的间隙；越小标签越高（12px 为 32px 高的标签，4px 为 40px）。其他布局不受影响。
+        title: 标签顶部间隙（Baseline 布局）
+        description: Baseline 布局下 48px 标签条顶部到标签之间的间隙；越小标签越高（12px 为 32px 高的标签，4px 为 40px）。其他布局不受影响。
         type: variable-number-slider
         default: 12
         min: 0
@@ -13834,204 +13756,166 @@ settings:
         format: px
     -
         id: grp-newtab-style
-        title: New tab style
-        title.zh: 新建Tab样式
-        description: "Content of a blank New Tab page: brand logo, tagline, and horizontal icon shortcuts."
-        description.zh: 新建标签页（New Tab）空白页的内容：品牌 Logo + 中英双语标语 + 横向图标快捷方式。
+        title: 新建标签页样式
+        description: 新建标签页（New Tab）空白页的内容：品牌 Logo + 中英双语标语 + 横向图标快捷方式。
         type: heading
         level: 4
         collapsed: true
     -
         id: newtab-lifein-on
-        title: Enable Lifein style
-        title.zh: 启用 Lifein 样式
-        description: On = Lifein branded page (logo + tagline + icon shortcuts, on by default); off = Obsidian's native blank page.
-        description.zh: 开 = Lifein 品牌样式（Logo + 标语 + 图标快捷方式，默认开启）；关 = 恢复 Obsidian 原生空白页。
+        title: 启用 Lifein 样式
+        description: 开 = Lifein 品牌样式（Logo + 标语 + 图标快捷方式，默认开启）；关 = 恢复 Obsidian 原生空白页。
         type: class-toggle
         default: true
     -
         id: grp-title-status
-        title: Title & status bar
-        title.zh: 标题与状态栏
+        title: 标题与状态栏
         type: heading
         level: 3
         collapsed: true
     -
         id: title-hover-show
-        title: Show note title on hover
-        title.zh: 笔记标题悬停显示
-        description: Hides the note title and path by default; shows them when hovering the title bar.
-        description.zh: 默认隐藏笔记标题与路径，鼠标悬停标题栏时显示
+        title: 笔记标题悬停显示
+        description: 默认隐藏笔记标题与路径，鼠标悬停标题栏时显示
         type: class-toggle
         default: true
     -
         id: hide-statusbar
-        title: Hide status bar
-        title.zh: 隐藏状态栏
-        description: Hides the bottom status bar by default; shows it on hover.
-        description.zh: 默认隐藏底部状态栏，鼠标悬停时显示
+        title: 隐藏状态栏
+        description: 默认隐藏底部状态栏，鼠标悬停时显示
         type: class-toggle
         default: true
     -
         id: grp-banner
-        title: Banner
-        title.zh: Banner
+        title: 笔记横幅
         type: heading
         level: 3
         collapsed: true
     -
         id: bannerimg-usage
-        title: How to use
-        title.zh: 使用方法
+        title: 使用方法
         type: info-text
         markdown: true
-        description: "Put this line on its own line at the very top of the note body, right under the frontmatter: `![[Banner06.jpg##bannerimg]]` — replace `Banner06.jpg` with the file name of your own image (a vault path such as `Attachments/Banner06.jpg` also works). The embed is stretched to the full text width and cropped to the height ratio set below. The `##bannerimg` suffix is what turns the embed into a banner, so keep it; use `##bannerimg-sm` or `##bannerimg-lg` for a shorter or taller banner."
-        description.zh: "在笔记正文最开头、属性区下方单独一行写入：`![[Banner06.jpg##bannerimg]]`，把 `Banner06.jpg` 换成你自己图片的文件名（写库内路径如 `Attachments/Banner06.jpg` 也可以）。图片会铺满正文宽度，并按下方设定的高度比例裁剪。`##bannerimg` 这个后缀正是触发横幅的关键，不能删；换成 `##bannerimg-sm` 或 `##bannerimg-lg` 就是更矮或更高的横幅。"
+        description: "在笔记正文最开头、属性区下方单独一行写入：`![[Banner06.jpg##bannerimg]]`，把 `Banner06.jpg` 换成你自己图片的文件名（写库内路径如 `Attachments/Banner06.jpg` 也可以）。图片会铺满正文宽度，并按下方设定的高度比例裁剪。`##bannerimg` 这个后缀正是触发横幅的关键，不能删；换成 `##bannerimg-sm` 或 `##bannerimg-lg` 就是更矮或更高的横幅。"
     -
         id: bannerimg-ratio
-        title: Banner height ratio
-        title.zh: Banner 高度比例
-        description: Banner height as a percentage of its width.
-        description.zh: Banner 高度占宽度的百分比
+        title: Banner 高度比例
+        description: Banner 高度占宽度的百分比
         type: variable-number
         default: 30
         format: "%"
     -
         id: bannerimg-border-radius
-        title: Banner radius
-        title.zh: Banner 圆角
+        title: Banner 圆角
         type: variable-number
         default: 8
         format: px
     -
         id: bannerimg-mask-start
-        title: Mask gradient start
-        title.zh: 遮罩渐变起点
-        description: Opacity start point of the bottom-to-top gradient (100% = no mask).
-        description.zh: 渐变从底部到顶部的不透明起点（100% = 无遮罩）
+        title: 遮罩渐变起点
+        description: 渐变从底部到顶部的不透明起点（100% = 无遮罩）
         type: variable-number
         default: 60
         format: "%"
     -
         id: grp-sidebar
-        title: Sidebar
-        title.zh: 侧边栏
+        title: 侧边栏
         type: heading
         level: 3
         collapsed: true
     -
         id: hide-sidebar-pin
-        title: Hide sidebar pin buttons
-        title.zh: 隐藏侧边栏固定按钮
-        description: Hides the tab pin buttons on both sidebars.
-        description.zh: 隐藏左右侧边栏的标签页固定按钮
+        title: 隐藏侧边栏固定按钮
+        description: 隐藏左右侧边栏的标签页固定按钮
         type: class-toggle
         default: true
     -
         id: grp-cup-anim
-        title: Sidebar animation
-        title.zh: 侧栏动画
-        description: Collapse animation for the sidebar tab header and panel action bar; expands on hover.
-        description.zh: 侧栏标签栏（tab-header）与面板操作条（nav-header）的收起式动画，鼠标移入即展开。
+        title: 侧栏动画
+        description: 侧栏标签栏（tab-header）与面板操作条（nav-header）的收起式动画，鼠标移入即展开。
         type: heading
         level: 4
         collapsed: true
     -
         id: cup-tab-style
-        title: Sidebar animation style
-        title.zh: 侧栏动画样式
-        description: "Dot: the tab bar and action bar collapse into a small dot, expanding on hover. Fold: the tab bar folds into a thin slit and the action bar into a dot, expanding on hover. Off: icons always visible, no collapse animation."
-        description.zh: 圆点：标签栏与操作条平时收缩成小圆点，悬停展开。折叠：标签栏平时折成一条细缝、操作条收缩成圆点，悬停展开。关闭：图标常显，无收起动画。
+        title: 侧栏动画样式
+        description: 圆点：标签栏与操作条平时收缩成小圆点，悬停展开。折叠：标签栏平时折成一条细缝、操作条收缩成圆点，悬停展开。关闭：图标常显，无收起动画。
         type: class-select
         allowEmpty: false
         default: cup-tab-dot
         options:
             -
-                label: 圆点 · Dot
+                label: 圆点
                 value: cup-tab-dot
             -
-                label: 折叠 · Fold
+                label: 折叠
                 value: cup-tab-fold
             -
                 label: 关闭（Obsidian 原生）
                 value: cup-tab-native
     -
         id: grp-snippet-hover-sidedock
-        title: Sidebar hover
-        title.zh: 侧边栏悬停
+        title: 侧边栏悬停
         type: heading
         level: 4
         collapsed: true
     -
         id: hover-mode
-        title: Hover expand mode
-        title.zh: 悬停展开模式
+        title: 悬停展开模式
         type: heading
         level: 5
         collapsed: false
     -
         id: hover-sidedock
-        title: Expand sidebar on hover
-        title.zh: 悬停展开侧边栏
-        description: Collapse the sidebar first; move the pointer to the left or right window edge to reveal it.
-        description.zh: 先把侧边栏折叠，鼠标移到窗口左/右边缘即展开。
+        title: 悬停展开侧边栏
+        description: 先把侧边栏折叠，鼠标移到窗口左/右边缘即展开。
         type: class-toggle
         addCommand: true
         default: true
     -
         id: hover-ribbon
-        title: Expand ribbon on hover
-        title.zh: 悬停展开功能区(ribbon)
-        description: Move the pointer to the far left edge of the window to reveal the left ribbon.
-        description.zh: 鼠标移到窗口最左边缘展开左侧 ribbon。
+        title: 悬停展开功能区(ribbon)
+        description: 鼠标移到窗口最左边缘展开左侧 ribbon。
         type: class-toggle
         default: false
         addCommand: true
     -
         id: hover-sidedock-sticky
-        title: Stay open while a tab is active
-        title.zh: 面板内有活动标签时保持展开
-        description: Pure CSS. After opening a file or focusing search in the sidebar, it stays open when the pointer leaves; turn off to collapse as soon as the pointer leaves.
-        description.zh: 纯 CSS 实现。侧栏里点开文件或聚焦搜索后，鼠标移开也不收回；关闭则鼠标离开即收起。
+        title: 面板内有活动标签时保持展开
+        description: 纯 CSS 实现。侧栏里点开文件或聚焦搜索后，鼠标移开也不收回；关闭则鼠标离开即收起。
         type: class-toggle
         addCommand: true
         default: true
     -
         id: hover-sidedock-mac-safe
-        title: Keep hover sidebar below window controls (macOS)
-        title.zh: 悬浮侧栏避开窗口按钮（macOS）
-        description: On macOS the hover sidebar starts below the title bar instead of covering the traffic lights, and its tab bar drops the left inset reserved for them. Applies to non-fullscreen macOS windows. Off by default so existing layouts are unchanged; turn on if the panel covering the traffic lights bothers you.
-        description.zh: macOS 下，悬停展开的侧栏从标题栏下方开始，不再盖住左上角红绿灯，标签条也不再为红绿灯留出左侧空白。仅 macOS 无边框窗口、非全屏时生效。默认关闭（保持原有满高外观）；如果面板挡住红绿灯，打开即可。
+        title: 悬浮侧栏避开窗口按钮（macOS）
+        description: macOS 下，悬停展开的侧栏从标题栏下方开始，不再盖住左上角红绿灯，标签条也不再为红绿灯留出左侧空白。仅 macOS 无边框窗口、非全屏时生效。默认关闭（保持原有满高外观）；如果面板挡住红绿灯，打开即可。
         type: class-toggle
         addCommand: true
         default: false
     -
         id: hover-sidedock-style
-        title: Floating surface style
-        title.zh: 悬浮面样式
+        title: 悬浮面样式
         type: class-select
         allowEmpty: false
         default: hover-sidedock-style-card
         options:
             -
-                label: 实心卡片 · Solid card
+                label: 实心卡片
                 value: hover-sidedock-style-card
             -
-                label: 渐变溶边 · Fade edge
+                label: 渐变溶边
                 value: hover-sidedock-style-fade
     -
         id: hover-sizedock
-        title: Hover size
-        title.zh: 悬停尺寸
+        title: 悬停尺寸
         type: heading
         level: 5
         collapsed: true
     -
         id: hover-sidedock-left-width
-        title: Left sidebar width
-        title.zh: 左侧栏宽度
-        description: Width of the left sidebar when expanded; independent of the right sidebar.
-        description.zh: 展开后左侧栏的宽度，与右侧栏独立设置。
+        title: 左侧栏宽度
+        description: 展开后左侧栏的宽度，与右侧栏独立设置。
         type: variable-number-slider
         default: 320
         min: 160
@@ -14040,10 +13924,8 @@ settings:
         format: px
     -
         id: hover-sidedock-right-width
-        title: Right sidebar width
-        title.zh: 右侧栏宽度
-        description: Width of the right sidebar when expanded; independent of the left sidebar.
-        description.zh: 展开后右侧栏的宽度，与左侧栏独立设置。
+        title: 右侧栏宽度
+        description: 展开后右侧栏的宽度，与左侧栏独立设置。
         type: variable-number-slider
         default: 320
         min: 160
@@ -14052,47 +13934,37 @@ settings:
         format: px
     -
         id: hover-sidedock-trigger-area
-        title: Handle width when collapsed
-        title.zh: 收起时露出的把手宽度
-        description: Width of the strip left at the window edge in the collapsed state; it is both the hover trigger and the visible handle.
-        description.zh: 折叠态下留在窗口边缘的条带宽度; 既是悬停触发区, 也是可见的展开按钮把手。
+        title: 收起时露出的把手宽度
+        description: 折叠态下留在窗口边缘的条带宽度; 既是悬停触发区, 也是可见的展开按钮把手。
         type: variable-text
         default: 14px
     -
         id: hover-sidedock-delay
-        title: Hover expand delay
-        title.zh: 悬停展开延迟
+        title: 悬停展开延迟
         type: variable-text
         default: 160ms
     -
         id: hover-sidedock-hide-delay
-        title: Collapse delay after pointer leaves
-        title.zh: 鼠标离开后多久才收起（宽限期）
-        description: How long to wait after the pointer leaves before collapsing, so the panel does not vanish abruptly. 0ms = collapse immediately.
-        description.zh: 鼠标离开面板后再等这么久才收起，避免面板"突然消失"。0ms = 立刻收起。
+        title: 鼠标离开后多久才收起（宽限期）
+        description: 鼠标离开面板后再等这么久才收起，避免面板"突然消失"。0ms = 立刻收起。
         type: variable-text
         default: 250ms
     -
         id: hover-sidedock-fade-width
-        title: Fade edge width (% of panel)
-        title.zh: 渐变溶边尾宽度(占面板宽度百分比)
-        description: Only applies when Floating surface style = Fade edge.
-        description.zh: 仅"悬浮面样式 = 渐变溶边"时生效。
+        title: 渐变溶边尾宽度(占面板宽度百分比)
+        description: 仅"悬浮面样式 = 渐变溶边"时生效。
         type: variable-text
         default: 150%
     -
         id: hover-sidedock-look
-        title: Floating panel appearance
-        title.zh: 悬停面板外观
+        title: 悬停面板外观
         type: heading
         level: 5
         collapsed: true
     -
         id: hover-sidedock-bg
-        title: Panel background (light / dark)
-        title.zh: 面板背景色（亮色 / 暗色）
-        description: Follows the theme background exactly until changed. Under Solid card it is the panel fill; under Fade edge it is the gradient start color.
-        description.zh: 未改动时完全跟随主题背景色。"实心卡片"下是面板底色；"渐变溶边"下是渐变起点色。
+        title: 面板背景色（亮色 / 暗色）
+        description: 未改动时完全跟随主题背景色。"实心卡片"下是面板底色；"渐变溶边"下是渐变起点色。
         type: variable-themed-color
         format: hex
         default-light: "#ffffff"
@@ -14100,10 +13972,8 @@ settings:
         opacity: 1
     -
         id: hover-sidedock-bg-opacity
-        title: Panel background opacity
-        title.zh: 面板背景不透明度
-        description: 1 = fully opaque, 0 = fully transparent. Affects the background layer only; text and icons are untouched.
-        description.zh: 1 = 完全不透明，0 = 完全透明。只作用于背景层，文字与图标不受影响。
+        title: 面板背景不透明度
+        description: 1 = 完全不透明，0 = 完全透明。只作用于背景层，文字与图标不受影响。
         type: variable-number-slider
         default: 1
         min: 0
@@ -14111,10 +13981,8 @@ settings:
         step: 0.05
     -
         id: hover-sidedock-blur
-        title: Panel background blur
-        title.zh: 面板背景模糊
-        description: Only applies when Floating surface style = Solid card; 0 = no blur.
-        description.zh: 仅"悬浮面样式 = 实心卡片"时生效；0 = 关闭模糊。
+        title: 面板背景模糊
+        description: 仅"悬浮面样式 = 实心卡片"时生效；0 = 关闭模糊。
         type: variable-number-slider
         default: 14
         min: 0
@@ -14123,47 +13991,41 @@ settings:
         format: px
     -
         id: grp-sidebar-tab-style
-        title: Sidebar tab style
-        title.zh: Sidebar tab style
-        description: Appearance of the sidebar tabs (Files, Search, Bookmarks, Outline, Properties…) adapted from Minimal, six variants.
-        description.zh: 侧边栏顶部标签（文件、搜索、书签、大纲、属性等）的外观，融合自 Minimal 主题，共 6 种。
+        title: 侧边栏标签页样式
+        description: 侧边栏顶部标签（文件、搜索、书签、大纲、属性等）的外观，融合自 Minimal 主题，共 6 种。
         type: heading
         level: 4
         collapsed: true
     -
         id: sidebar-tabs-style
-        title: Sidebar tab style
-        title.zh: 侧栏标签样式
-        description: Index round / Index square / Modern compact / Modern wide / Square / Underline.
-        description.zh: Index round 圆角索引卡 / Index square 方角索引卡 / Modern compact 现代紧凑 / Modern wide 现代宽版 / Square 方角方块 / Underline 下划线。
+        title: 侧栏标签样式
+        description: Index round 圆角索引卡 / Index square 方角索引卡 / Modern compact 现代紧凑 / Modern wide 现代宽版 / Square 方角方块 / Underline 下划线。
         type: class-select
         allowEmpty: false
         default: sidebar-tabs-default
         options:
             -
-                label: Index round
+                label: 圆角索引卡
                 value: sidebar-tabs-index
             -
-                label: Index square
+                label: 方角索引卡
                 value: sidebar-tabs-square
             -
-                label: Modern compact
+                label: 现代紧凑
                 value: sidebar-tabs-default
             -
-                label: Modern wide
+                label: 现代宽版
                 value: sidebar-tabs-wide
             -
-                label: Square
+                label: 方角方块
                 value: sidebar-tabs-plain-square
             -
-                label: Underline
+                label: 下划线
                 value: sidebar-tabs-underline
     -
         id: sidebar-tab-roundness
-        title: Index round radius
-        title.zh: Index round 圆角
-        description: Corner radius of Index round tabs in the sidebar. Square variants are fixed at 0 and unaffected.
-        description.zh: 侧栏 Index round 标签的圆角大小。方角类变体固定为 0，不受此项影响。
+        title: Index round 圆角
+        description: 侧栏 Index round 标签的圆角大小。方角类变体固定为 0，不受此项影响。
         type: variable-number-slider
         default: 8
         min: 0
@@ -14172,10 +14034,8 @@ settings:
         format: px
     -
         id: sidebar-underline-thickness
-        title: Underline thickness
-        title.zh: Underline 粗细
-        description: Thickness of the underline in the sidebar's Underline variant (accent color when active, gray on hover).
-        description.zh: 侧栏 Underline 变体下划线的粗细（激活项为强调色、悬停为灰色）。
+        title: Underline 粗细
+        description: 侧栏 Underline 变体下划线的粗细（激活项为强调色、悬停为灰色）。
         type: variable-number-slider
         default: 2
         min: 1
@@ -14184,67 +14044,53 @@ settings:
         format: px
     -
         id: grp-file-list
-        title: File list
-        title.zh: 文件列表
-        description: Settings for the Files panel list area in the sidebar.
-        description.zh: 侧边栏「文件」面板（Files）列表区域的相关设置。
+        title: 文件列表
+        description: 侧边栏「文件」面板（Files）列表区域的相关设置。
         type: heading
         level: 4
         collapsed: true
     -
         id: nav-row-hover
-        title: Folder/file hover background
-        title.zh: 文件夹/文件悬停底色
-        description: Shows a background when hovering a folder or file name in the sidebar, distinguishing it from the rest.
-        description.zh: 鼠标划过侧边栏的文件夹或文件名时显示底色，与未划过区域区分
+        title: 文件夹/文件悬停底色
+        description: 鼠标划过侧边栏的文件夹或文件名时显示底色，与未划过区域区分
         type: class-toggle
         default: true
     -
         id: grp-focus-mode
-        title: Focus modes
-        title.zh: 专注模式
-        description: A minimal "light" focus mode separate from the built-in Full Focus Mode (styles adapted from the Underwater theme, included in the theme file and driven by the Light Focus Mode block).
-        description.zh: 独立于主题内置 Full Focus Mode 的「light」极简模式（样式源自 Underwater 主题，已写入主题，由 Light Focus Mode 块提供）。
+        title: 专注模式
+        description: 独立于主题内置 Full Focus Mode 的「light」极简模式（样式源自 Underwater 主题，已写入主题，由 Light Focus Mode 块提供）。
         type: heading
         level: 3
         collapsed: true
     -
         id: light-focus-mode
-        title: Light Focus Mode
-        title.zh: Light Focus Mode 专注模式
-        description: On = enter the light focus minimal mode (hides tabs, title bar, status bar, property headings, scrollbars). You can bind a hotkey to this toggle under Settings → Hotkeys.
-        description.zh: 开启 = 进入 light focus 极简模式（隐藏标签页 / 标题栏 / 状态栏 / 属性标题 / 滚动条）。可在「设置 → 快捷键」中为此开关绑定快捷键。
+        title: Light Focus Mode 专注模式
+        description: 开启 = 进入 light focus 极简模式（隐藏标签页 / 标题栏 / 状态栏 / 属性标题 / 滚动条）。可在「设置 → 快捷键」中为此开关绑定快捷键。
         type: class-toggle
         addCommand: true
         default: false
     -
         id: grp-editor-typography
-        title: Editor & typography
-        title.zh: 编辑与排版
-        description: Typography for body text, inline and block elements (blockquotes, tags, links, embeds, progress bars), lists, and tables.
-        description.zh: 正文文本、行内与块级元素（引用块 / 标签 / 链接 / 嵌入块 / 进度条）、列表与表格的排版样式。
+        title: 编辑与排版
+        description: 正文文本、行内与块级元素（引用块 / 标签 / 链接 / 嵌入块 / 进度条）、列表与表格的排版样式。
         type: heading
         level: 2
         collapsed: true
     -
         id: grp-text
-        title: Paragraphs
-        title.zh: 段落
+        title: 段落
         type: heading
         level: 3
         collapsed: true
     -
         id: text-justify
-        title: Justify text
-        title.zh: 文字两端对齐
+        title: 文字两端对齐
         type: class-toggle
         default: true
     -
         id: tf-line-height
-        title: Body line height
-        title.zh: 正文行高
-        description: Line height shared by editing and reading views; default 1.6.
-        description.zh: 编辑与预览模式正文共用的行高（行间距）；默认 1.6
+        title: 正文行高
+        description: 编辑与预览模式正文共用的行高（行间距）；默认 1.6
         type: variable-number-slider
         default: 1.6
         min: 1.2
@@ -14252,10 +14098,8 @@ settings:
         step: 0.05
     -
         id: tf-edit-para-spacing
-        title: Paragraph spacing in editing view
-        title.zh: 编辑模式段落间距
-        description: Spacing between paragraphs in the editor; applies to blank lines between paragraphs in both source mode and live preview. Default 0 (a blank line is as tall as a text line). Above 0, a blank line shrinks back as soon as you type in it.
-        description.zh: 编辑视图下段落之间的间距；作用于段落之间的空行（源码模式与实时预览均生效），默认 0（空行与正文行等高）；大于 0 时，在空行输入文字后该行会缩回正文行高
+        title: 编辑模式段落间距
+        description: 编辑视图下段落之间的间距；作用于段落之间的空行（源码模式与实时预览均生效），默认 0（空行与正文行等高）；大于 0 时，在空行输入文字后该行会缩回正文行高
         type: variable-number-slider
         default: 0
         min: 0
@@ -14264,10 +14108,8 @@ settings:
         format: em
     -
         id: p-spacing
-        title: Paragraph spacing in reading view
-        title.zh: 阅读模式段落间距
-        description: Space above paragraphs in reading/preview view; default 0.5rem.
-        description.zh: 阅读/预览视图下段落上方的间距，默认 0.5rem
+        title: 阅读模式段落间距
+        description: 阅读/预览视图下段落上方的间距，默认 0.5rem
         type: variable-number-slider
         default: 0.5
         min: 0
@@ -14276,10 +14118,8 @@ settings:
         format: rem
     -
         id: p-spacing-heading
-        title: Heading spacing in reading view
-        title.zh: 阅读模式标题间距（标题与正文额外间距）
-        description: Reading/preview view only; extra spacing added above headings and between heading and body. Default 0.
-        description.zh: 仅作用于阅读/预览模式；在原生间距基础上，额外叠加在标题上方与标题下方（标题与正文之间）的间距；默认 0
+        title: 阅读模式标题间距（标题与正文额外间距）
+        description: 仅作用于阅读/预览模式；在原生间距基础上，额外叠加在标题上方与标题下方（标题与正文之间）的间距；默认 0
         type: variable-number-slider
         default: 0
         min: 0
@@ -14288,27 +14128,22 @@ settings:
         format: rem
     -
         id: grp-inline
-        title: Inline & block elements
-        title.zh: 行内、块级元素
+        title: 行内、块级元素
         type: heading
         level: 3
         collapsed: true
     -
         id: blockquote-border-color
-        title: Blockquote border color
-        title.zh: 引用块竖线颜色
-        description: Color of the vertical line on the left of blockquotes; soft green by default.
-        description.zh: 引用块（blockquote）左侧竖线颜色，默认淡绿
+        title: 引用块竖线颜色
+        description: 引用块（blockquote）左侧竖线颜色，默认淡绿
         type: variable-themed-color
         format: hex
         default-light: "#8fd9a8"
         default-dark: "#56c878"
     -
         id: text-selection
-        title: Text selection background color
-        title.zh: 文本选取背景色
-        description: Background color when you select text, in light and dark mode. Default is theme green at 20% (light) / 36% (dark) alpha. Once you set this, it fully replaces the default and no longer follows the green color picker.
-        description.zh: 选中文本时的背景色，明暗两档各自独立。默认为主题绿 20% 不透明度（浅色）/ 36%（深色）。注意：一旦在此设置，该颜色将完全接管默认值，不再跟随上方强调色/绿色的取色器变化。
+        title: 文本选取背景色
+        description: 选中文本时的背景色，明暗两档各自独立。默认为主题绿 20% 不透明度（浅色）/ 36%（深色）。注意：一旦在此设置，该颜色将完全接管默认值，不再跟随上方强调色/绿色的取色器变化。
         type: variable-themed-color
         format: hex
         opacity: true
@@ -14316,10 +14151,8 @@ settings:
         default-dark: "#3FD1305C"
     -
         id: text-highlight-bg
-        title: Highlighted text background color
-        title.zh: 高亮文本背景色
-        description: Background color of ==highlighted== text (mark / cm-highlight) in light and dark mode. Default is warm amber at 59% alpha. Once you set this, it replaces the amber default; the colored variants (==red==, ==orange==, ...) keep their own colors, while the search-result flash and quick-switcher suggestion highlights share this same chain and will also follow your setting. Pushing the opacity too high in dark mode costs text contrast.
-        description.zh: ==像这样== 高亮文本（mark / cm-highlight）的背景色，明暗两档各自独立。默认为暖琥珀色 59% 不透明度。注意：一旦在此设置，将替换默认的琥珀底色；彩色高亮变体（==红==、==橙==等）仍使用各自原有颜色，而搜索结果闪烁高亮与快速切换器建议高亮与黄色高亮共用同一条链，也会随之变化。深色档下若把透明度推得过高，会牺牲高亮文字的可读性。
+        title: 高亮文本背景色
+        description: ==像这样== 高亮文本（mark / cm-highlight）的背景色，明暗两档各自独立。默认为暖琥珀色 59% 不透明度。注意：一旦在此设置，将替换默认的琥珀底色；彩色高亮变体（==红==、==橙==等）仍使用各自原有颜色，而搜索结果闪烁高亮与快速切换器建议高亮与黄色高亮共用同一条链，也会随之变化。深色档下若把透明度推得过高，会牺牲高亮文字的可读性。
         type: variable-themed-color
         format: hex
         opacity: true
@@ -14327,45 +14160,39 @@ settings:
         default-dark: "#E0BC7195"
     -
         id: grp-tag
-        title: Tags
-        title.zh: 标签
+        title: 标签
         type: heading
         level: 4
         collapsed: true
     -
         id: hide-hashtag
-        title: "Hide # in tags"
-        title.zh: "隐藏标签里的 # 号"
+        title: "隐藏标签里的 # 号"
         type: class-toggle
         default: true
     -
         id: tag-style
-        title: Tag Style
-        title.zh: 标签样式
-        description: Choose the tag style (adapted from a community theme).
-        description.zh: 选择标签样式（提取自社区主题）
+        title: 标签样式
+        description: 选择标签样式（提取自社区主题）
         type: class-select
         allowEmpty: false
         default: tags-default
         options:
             -
-                label: Default 默认
+                label: 默认
                 value: tags-default
             -
-                label: Plain text 纯文本
+                label: 纯文本
                 value: tags-plain
             -
-                label: Pill 胶囊
+                label: 胶囊
                 value: tags-pill
             -
-                label: Rounded 圆角
+                label: 圆角
                 value: tags-rounded
     -
         id: tb-border-width
-        title: Tag border thickness
-        title.zh: 标签边框粗细
-        description: Border width of the tag pill.
-        description.zh: 标签气泡的描边宽度
+        title: 标签边框粗细
+        description: 标签气泡的描边宽度
         type: variable-number-slider
         default: 0
         min: 0
@@ -14374,10 +14201,8 @@ settings:
         format: px
     -
         id: tb-font-size
-        title: Tag font size
-        title.zh: 标签文字大小
-        description: Font size of inline tags in reading and editing views.
-        description.zh: 行内标签的字号（阅读与编辑视图）
+        title: 标签文字大小
+        description: 行内标签的字号（阅读与编辑视图）
         type: variable-number-slider
         default: 0.875
         min: 0.7
@@ -14386,10 +14211,8 @@ settings:
         format: em
     -
         id: tb-vertical-padding
-        title: Tag height (vertical padding)
-        title.zh: 标签高度（上下内边距）
-        description: Overall tag height, controlled by top and bottom padding.
-        description.zh: 标签气泡的整体高度，由上下内边距控制
+        title: 标签高度（上下内边距）
+        description: 标签气泡的整体高度，由上下内边距控制
         type: variable-number-slider
         default: 3.5
         min: 0
@@ -14398,10 +14221,8 @@ settings:
         format: px
     -
         id: tb-color
-        title: Tag text color
-        title.zh: 标签文字颜色
-        description: Light and dark are separate palettes and must be set independently (defaults derived from the current scheme).
-        description.zh: 明/暗为两套独立色板，需分别设置（默认值取自当前配色）
+        title: 标签文字颜色
+        description: 明/暗为两套独立色板，需分别设置（默认值取自当前配色）
         type: variable-themed-color
         opacity: true
         format: hex
@@ -14409,10 +14230,8 @@ settings:
         default-dark: '#a68af9'
     -
         id: tb-background
-        title: Tag background
-        title.zh: 标签背景
-        description: "Light and dark are separate palettes and must be set independently (default: accent color at 10% opacity)."
-        description.zh: 明/暗为两套独立色板，需分别设置（默认取强调色 10% 透明）
+        title: 标签背景
+        description: 明/暗为两套独立色板，需分别设置（默认取强调色 10% 透明）
         type: variable-themed-color
         opacity: true
         format: hex
@@ -14420,10 +14239,8 @@ settings:
         default-dark: '#8a5cf51a'
     -
         id: tb-background-hover
-        title: Tag background (Hover, reading mode only)
-        title.zh: 标签背景（悬停，仅阅读模式）
-        description: Reading mode only; light and dark are separate palettes
-        description.zh: 仅阅读模式生效；明/暗为两套独立色板，需分别设置（默认取强调色 20% 透明）
+        title: 标签背景（悬停，仅阅读模式）
+        description: 仅阅读模式生效；明/暗为两套独立色板，需分别设置（默认取强调色 20% 透明）
         type: variable-themed-color
         opacity: true
         format: hex
@@ -14431,91 +14248,71 @@ settings:
         default-dark: '#8a5cf533'
     -
         id: grp-link
-        title: Links
-        title.zh: 链接
+        title: 链接
         type: heading
         level: 4
         collapsed: true
     -
         id: link-no-underline
-        title: Hide link underlines
-        title.zh: 隐藏链接下划线
-        description: Applies to both internal and external links.
-        description.zh: 内部链接与外部链接同时生效
+        title: 隐藏链接下划线
+        description: 内部链接与外部链接同时生效
         type: class-toggle
         default: false
         addCommand: true
     -
         id: link-color-internal
-        title: Internal link color
-        title.zh: 内部链接颜色
-        description: "Accepts #rrggbb / rgb() / color names / var(--xxx); follows the theme accent by default."
-        description.zh: "可填 #rrggbb / rgb() / 颜色名 / var(--xxx)；默认跟随主题强调色"
+        title: 内部链接颜色
+        description: "可填 #rrggbb / rgb() / 颜色名 / var(--xxx)；默认跟随主题强调色"
         type: variable-text
         default: "var(--text-accent)"
     -
         id: link-color-unresolved
-        title: Unresolved link color
-        title.zh: 未解析链接颜色
-        description: For internal links pointing to notes that don't exist yet; fainter than resolved links by default.
-        description.zh: 指向尚未创建文档的内部链接；默认比已创建链接更淡
+        title: 未解析链接颜色
+        description: 指向尚未创建文档的内部链接；默认比已创建链接更淡
         type: variable-text
         default: "color-mix(in srgb, var(--link-color-internal, var(--text-accent)) 85%, var(--background-primary))"
     -
         id: link-color-external
-        title: External link color
-        title.zh: 外部链接颜色
-        description: "Accepts #rrggbb / rgb() / color names / var(--xxx); follows the theme accent by default."
-        description.zh: "可填 #rrggbb / rgb() / 颜色名 / var(--xxx)；默认跟随主题强调色"
+        title: 外部链接颜色
+        description: "可填 #rrggbb / rgb() / 颜色名 / var(--xxx)；默认跟随主题强调色"
         type: variable-text
         default: "var(--text-accent)"
     -
         id: link-hover-follow
-        title: Hover color follows link color
-        title.zh: 悬停色跟随链接色
-        description: Off = Obsidian's native hover color; on = derived automatically from the link color.
-        description.zh: 关闭时悬停色为 Obsidian 原生；开启后按链接色自动派生
+        title: 悬停色跟随链接色
+        description: 关闭时悬停色为 Obsidian 原生；开启后按链接色自动派生
         type: class-toggle
         default: false
     -
         id: link-editing-mode
-        title: Link Editing Mode
-        title.zh: 链接编辑模式
-        description: Disables left-click navigation on links.
-        description.zh: 取消链接的鼠标左键点击事件
+        title: 链接编辑模式
+        description: 取消链接的鼠标左键点击事件
         type: class-toggle
         default: true
         addCommand: true
     -
         id: link-shorten
-        title: Link Shorten
-        title.zh: 缩短链接
-        description: In live preview, long links collapse to 🔗 and aliased links to 📜; expand on hover.
-        description.zh: 实时预览下，长链接折叠为 🔗、带别名的链接折叠为 📜，悬停时展开
+        title: 缩短链接
+        description: 实时预览下，长链接折叠为 🔗、带别名的链接折叠为 📜，悬停时展开
         type: class-toggle
         default: true
         addCommand: true
     -
         id: grp-textblock
-        title: Plain text blocks
-        title.zh: 文本块
+        title: 文本块
         type: heading
         level: 4
         collapsed: true
     -
         id: codeblock-plaintext
-        title: Style plain text blocks
-        title.zh: 文本块美化
-        description: Applies the theme style to plain-text code blocks (no language). Off restores Obsidian's default code block. Line numbers are hidden inside plain text blocks; real code blocks (e.g. js) are unaffected.
-        description.zh: 开启后，纯文本代码块（文本块，无编程无语言）应用主题风格；关闭则恢复 Obsidian 原生默认代码块样式。文本块内的行号会被隐藏，真实代码块（如 js）不受影响。
+        title: 文本块美化
+        description: 开启后，纯文本代码块（文本块，无编程无语言）应用主题风格；关闭则恢复 Obsidian 原生默认代码块样式。文本块内的行号会被隐藏，真实代码块（如 js）不受影响。
         type: class-toggle
         default: true
     -
         id: codeblock-plaintext-font-size
-        title: Plain text block font size
-        title.zh: 文本块字号
-        description: Plain text blocks only; default 14px.
-        description.zh: 仅对纯文本块生效；默认 14px。
+        title: 文本块字号
+        description: 仅对纯文本块生效；默认 14px。
         type: variable-number-slider
         default: 14
         min: 12
@@ -14524,10 +14321,8 @@ settings:
         format: px
     -
         id: codeblock-plaintext-line-height
-        title: Plain text block line height
-        title.zh: 文本块行高
-        description: Plain text blocks only; follows body line height by default (1.5).
-        description.zh: 仅对纯文本块生效；默认跟随正文行高（1.5）。
+        title: 文本块行高
+        description: 仅对纯文本块生效；默认跟随正文行高（1.5）。
         type: variable-number-slider
         default: 1.5
         min: 1.2
@@ -14535,10 +14330,8 @@ settings:
         step: 0.1
     -
         id: codeblock-plaintext-pad-x
-        title: Plain text block horizontal padding
-        title.zh: 文本块水平内边距
-        description: Plain text blocks only; left and right padding, shared by reading and editing views so both match. Default 12px.
-        description.zh: 仅对纯文本块生效；控制文字左右留白，阅读与编辑视图共用（保证两视图一致），默认 12px。
+        title: 文本块水平内边距
+        description: 仅对纯文本块生效；控制文字左右留白，阅读与编辑视图共用（保证两视图一致），默认 12px。
         type: variable-number-slider
         default: 12
         min: 0
@@ -14547,10 +14340,8 @@ settings:
         format: px
     -
         id: codeblock-plaintext-pad-y
-        title: Plain text block vertical padding
-        title.zh: 文本块垂直内边距
-        description: Plain text blocks only; top and bottom padding, shared by reading and editing views so both match. Default 14px.
-        description.zh: 仅对纯文本块生效；控制文字上下留白，阅读与编辑视图共用（保证两视图一致），默认 14px。
+        title: 文本块垂直内边距
+        description: 仅对纯文本块生效；控制文字上下留白，阅读与编辑视图共用（保证两视图一致），默认 14px。
         type: variable-number-slider
         default: 14
         min: 0
@@ -14559,19 +14350,15 @@ settings:
         format: px
     -
         id: grp-progress
-        title: Progress bars
-        title.zh: 进度条
-        description: Progress bar styling for HTML progress elements in notes (adapted from Minimal).
-        description.zh: 笔记正文里 HTML progress 元素的进度条样式（融合自 Minimal 主题）。
+        title: 进度条
+        description: 笔记正文里 HTML progress 元素的进度条样式（融合自 Minimal 主题）。
         type: heading
         level: 4
         collapsed: true
     -
         id: progress-complete
-        title: Completed progress bar color
-        title.zh: 进度条完成色
-        description: Uses the accent color by default.
-        description.zh: 默认使用强调色
+        title: 进度条完成色
+        description: 默认使用强调色
         type: variable-themed-color
         opacity: true
         format: hex
@@ -14579,79 +14366,64 @@ settings:
         default-dark: '#'
     -
         id: grp-embed
-        title: Embeds
-        title.zh: 嵌入块
-        description: Behaviour of embedded notes (the card that shows another note's content).
-        description.zh: 嵌入块（把另一篇笔记的内容嵌进来的卡片）的相关设置。
+        title: 嵌入块
+        description: 嵌入块（把另一篇笔记的内容嵌进来的卡片）的相关设置。
         type: heading
         level: 4
         collapsed: true
     -
         id: embed-link-hidden
-        title: Hide the embed link icon
-        title.zh: 隐藏链接图标
-        description: The icon in the top-right corner of an embed that opens the source note. On (default) = fully hidden, fades in when you hover the embed. Off = stays visible at low opacity, and turns solid on hover.
-        description.zh: 嵌入块右上角那个"跳转到原文"的图标。开启（默认）= 完全隐藏，鼠标悬停到嵌入块时淡入显示；关闭 = 以低透明度常显，悬停时变为清晰。编辑（实时预览）与阅读模式都生效。
+        title: 隐藏链接图标
+        description: 嵌入块右上角那个"跳转到原文"的图标。开启（默认）= 完全隐藏，鼠标悬停到嵌入块时淡入显示；关闭 = 以低透明度常显，悬停时变为清晰。编辑（实时预览）与阅读模式都生效。
         type: class-toggle
         default: true
     -
         id: grp-code-syntax
-        title: Syntax highlighting
-        title.zh: 语法高亮
-        description: Colors for keywords, strings, functions, and more in code blocks. Uses Obsidian's built-in palette by default; with Follow scheme, the whole syntax palette is derived from the scheme's seed hue.
-        description.zh: 代码块里关键字、字符串、函数等的配色。默认沿用 Obsidian 内置色板；换成「跟随配色方案」后，整套语法色从方案种子的色相派生。
+        title: 语法高亮
+        description: 代码块里关键字、字符串、函数等的配色。默认沿用 Obsidian 内置色板；换成「跟随配色方案」后，整套语法色从方案种子的色相派生。
         type: heading
         level: 3
         collapsed: true
     -
         id: code-syntax-style
-        title: Syntax palette
-        title.zh: 语法配色
-        description: Follow theme = Obsidian's built-in palette (yellow functions / pink keywords / red operators / green strings / purple numbers); Follow scheme = derived from the scheme seed's hue wheel, so switching schemes recolors code too; Quiet = collapsed to one low-saturation hue, separated by lightness only.
-        description.zh: 「跟随主题」= Obsidian 内置色板（黄函数 / 粉关键字 / 红操作符 / 绿字符串 / 紫数值）；「跟随配色方案」= 从方案种子的色相环派生，换方案代码高亮一起换；「静默」= 收敛到单一色相的低饱和，只靠明度分层。
+        title: 语法配色
+        description: 「跟随主题」= Obsidian 内置色板（黄函数 / 粉关键字 / 红操作符 / 绿字符串 / 紫数值）；「跟随配色方案」= 从方案种子的色相环派生，换方案代码高亮一起换；「静默」= 收敛到单一色相的低饱和，只靠明度分层。
         type: class-select
         allowEmpty: false
         default: code-syntax-follow
         options:
             -
-                label: 跟随主题 · Follow theme
+                label: 跟随主题
                 value: code-syntax-follow
             -
-                label: 跟随配色方案 · Follow scheme
+                label: 跟随配色方案
                 value: code-syntax-scheme
             -
-                label: 静默 · Quiet
+                label: 静默
                 value: code-syntax-quiet
     -
         id: grp-list
-        title: Lists
-        title.zh: 列表
+        title: 列表
         type: heading
         level: 3
         collapsed: true
     -
         id: rainbow-list
-        title: Rainbow lists
-        title.zh: 多彩列表
-        description: Guide lines, numbers, and bullets in ordered and unordered lists take rainbow colors by nesting level.
-        description.zh: 有序与无序列表的层级引导线、编号/符号均按层级显示彩虹色
+        title: 多彩列表
+        description: 有序与无序列表的层级引导线、编号/符号均按层级显示彩虹色
         type: class-toggle
         default: true
     -
         id: grp-tasklist
-        title: Checkbox
-        title.zh: Checkbox
-        description: Appearance styles for checkboxes, plus size / color / strike-through options shared by all three styles.
-        description.zh: 复选框的外观风格，以及三套风格共用的尺寸 / 颜色 / 完成线参数。
+        title: 复选框
+        description: 复选框的外观风格，以及三套风格共用的尺寸 / 颜色 / 完成线参数。
         type: heading
         level: 4
         collapsed: false
     -
         id: cb-style
-        title: Checkbox style
-        title.zh: 复选框样式
-        description: Choose the checkbox appearance; the three styles are mutually exclusive. Common options below apply to all three; each style also has its own options.
-        description.zh: 选择复选框的外观风格，三套互斥。下方「通用参数」对三套同时生效，各风格另有自己的专属参数。
+        title: 复选框样式
+        description: 选择复选框的外观风格，三套互斥。下方「通用参数」对三套同时生效，各风格另有自己的专属参数。
         type: class-select
         allowEmpty: false
         default: cb-style-lifein
@@ -14660,34 +14432,28 @@ settings:
             label: Lifein 风格
             value: cb-style-lifein
           -
-            label: Border 风格
+            label: 边框风格
             value: cb-style-border
           -
-            label: Baseline 风格
+            label: 基线风格
             value: cb-style-baseline
     -
         id: grp-cb-common
-        title: Common options
-        title.zh: 通用参数
-        description: Shared by all three checkbox styles. Leave blank to keep each style's own default; fill in to override all three together.
-        description.zh: 三套复选框风格共用。留空则各风格保持自己的默认值，填写后三套风格一起跟随。
+        title: 通用参数
+        description: 三套复选框风格共用。留空则各风格保持自己的默认值，填写后三套风格一起跟随。
         type: heading
         level: 5
         collapsed: false
     -
         id: cbk-radius
-        title: Radius
-        title.zh: 圆角
-        description: "Accepts any CSS border-radius value, e.g. 4px or 50% (circle). Leave blank for each style's default: Lifein 4px, Border 6px, Baseline 4px."
-        description.zh: 接受任何 CSS border-radius 值，例如 4px 或 50%（圆形）。留空则用各风格默认值：Lifein 4px、Border 6px、Baseline 4px。
+        title: 圆角
+        description: 接受任何 CSS border-radius 值，例如 4px 或 50%（圆形）。留空则用各风格默认值：Lifein 4px、Border 6px、Baseline 4px。
         type: variable-text
         default: ""
     -
         id: cbk-size
-        title: Size
-        title.zh: 尺寸
-        description: Checkbox edge length, 12–24px. Default 16px (= Obsidian default body font size). The original defaults followed body font size; a value here fixes all three styles to it.
-        description.zh: 复选框边长，12–24px。默认 16px（= Obsidian 默认正文字号）；三套风格原默认均跟随正文字号，此处固定后三套一起跟随固定值。
+        title: 尺寸
+        description: 复选框边长，12–24px。默认 16px（= Obsidian 默认正文字号）；三套风格原默认均跟随正文字号，此处固定后三套一起跟随固定值。
         type: variable-number-slider
         format: px
         default: 16
@@ -14696,217 +14462,175 @@ settings:
         step: 1
     -
         id: cbk-color
-        title: Checked fill
-        title.zh: 勾选填充色
-        description: "Fill color of the box when checked. Leave blank for each style's default: theme green for Lifein / Border; theme accent for Baseline."
-        description.zh: 勾选后方框的填充色。留空则用各风格默认值：Lifein / Border 主题绿、Baseline 主题强调色。
+        title: 勾选填充色
+        description: 勾选后方框的填充色。留空则用各风格默认值：Lifein / Border 主题绿、Baseline 主题强调色。
         type: variable-themed-color
         format: hex
     -
         id: cbk-color-hover
-        title: Checked hover fill
-        title.zh: 悬停填充色
-        description: Fill color when hovering a checked item. Leave blank so each style follows Checked fill.
-        description.zh: 悬停已勾选项时的填充色。留空则各风格跟随「勾选填充色」。
+        title: 悬停填充色
+        description: 悬停已勾选项时的填充色。留空则各风格跟随「勾选填充色」。
         type: variable-themed-color
         format: hex
     -
         id: cbk-marker-color
-        title: Checkmark color
-        title.zh: 对勾颜色
-        description: "Color of the checkmark. Leave blank for each style's default: white for Lifein; background color for Border / Baseline."
-        description.zh: 勾选符号（对勾）的颜色。留空则用各风格默认值：Lifein 白色、Border / Baseline 背景色。
+        title: 对勾颜色
+        description: 勾选符号（对勾）的颜色。留空则用各风格默认值：Lifein 白色、Border / Baseline 背景色。
         type: variable-themed-color
         format: hex
     -
         id: cbk-border-color
-        title: Border color
-        title.zh: 边框颜色
-        description: Outline color when unchecked. Leave blank and all three use the faintest body text level (Lifein also adds a soft green outline on top of it).
-        description.zh: 未勾选状态的外框颜色。留空则三套均用正文最浅一级（Lifein 未勾选另有淡绿描边，会在此基础上叠加）。
+        title: 边框颜色
+        description: 未勾选状态的外框颜色。留空则三套均用正文最浅一级（Lifein 未勾选另有淡绿描边，会在此基础上叠加）。
         type: variable-themed-color
         format: hex
     -
         id: cbk-border-color-hover
-        title: Checkbox hover border
-        title.zh: 悬停边框颜色
-        description: "Outline color when hovering an unchecked item. Leave blank for each style's default: secondary text for Lifein / Baseline; same as Border color for Border."
-        description.zh: 悬停未勾选项时的外框颜色。留空则用各风格默认值：Lifein / Baseline 正文次级、Border 同边框颜色。
+        title: 悬停边框颜色
+        description: 悬停未勾选项时的外框颜色。留空则用各风格默认值：Lifein / Baseline 正文次级、Border 同边框颜色。
         type: variable-themed-color
         format: hex
     -
         id: cbk-strike-off
-        title: Disable strike-through on done lines
-        title.zh: 关闭完成行的删除线
-        description: Done lines are struck through by default; turn this on to remove the strike-through and restore normal text color. Applies to all three styles.
-        description.zh: 默认已完成行带删除线；开启后取消删除线，并把行文字恢复为正文颜色。三套风格通用。
+        title: 关闭完成行的删除线
+        description: 默认已完成行带删除线；开启后取消删除线，并把行文字恢复为正文颜色。三套风格通用。
         type: class-toggle
         default: false
     -
         id: cbk-alt-off
-        title: Disable alternate glyphs
-        title.zh: 关闭备用字形
-        description: Off = alternate status characters like > < * " are shown as a default checkmark; core states [ ], [x], [/], [-] are unaffected. Applies to all three styles.
-        description.zh: 关闭后 > < * " 等备用状态字符一律显示为默认对勾；核心的 [ ]、[x]、[/]、[-] 不受影响。三套风格通用。
+        title: 关闭备用字形
+        description: 关闭后 > < * " 等备用状态字符一律显示为默认对勾；核心的 [ ]、[x]、[/]、[-] 不受影响。三套风格通用。
         type: class-toggle
         default: false
     -
         id: grp-cb-lifein
-        title: Lifein style · exclusive
-        title.zh: Lifein 风格 · 专属
-        description: Only applies when Checkbox style = Lifein.
-        description.zh: 仅在复选框样式选择「Lifein 风格」时生效。
+        title: Lifein 风格 · 专属
+        description: 仅在复选框样式选择「Lifein 风格」时生效。
         type: heading
         level: 5
         collapsed: true
     -
         id: lif-tf-anim-off
-        title: Disable check animation
-        title.zh: 关闭勾选动画
-        description: Turns off the scale bounce and soft glow when checking a box.
-        description.zh: 关闭勾选时的缩放弹跳与柔光晕动画。
+        title: 关闭勾选动画
+        description: 关闭勾选时的缩放弹跳与柔光晕动画。
         type: class-toggle
         default: false
     -
         id: lif-tf-hover-off
-        title: Disable hover glow
-        title.zh: 关闭悬停柔光
-        description: Turns off the soft glow when hovering a checkbox.
-        description.zh: 关闭鼠标悬停复选框时的柔和光晕。
+        title: 关闭悬停柔光
+        description: 关闭鼠标悬停复选框时的柔和光晕。
         type: class-toggle
         default: false
     -
         id: grp-cb-border
-        title: Border style · exclusive
-        title.zh: Border 风格 · 专属
-        description: Only applies when Checkbox style = Border.
-        description.zh: 仅在复选框样式选择「Border 风格」时生效。
+        title: Border 风格 · 专属
+        description: 仅在复选框样式选择「Border 风格」时生效。
         type: heading
         level: 5
         collapsed: true
     -
         id: brd-hover-outline-off
-        title: Disable hover outline
-        title.zh: 关闭悬停外描边
-        description: When off, hovering a checkbox no longer shows a 2px outer outline.
-        description.zh: 关闭后悬停复选框不再出现 2px 外描边。
+        title: 关闭悬停外描边
+        description: 关闭后悬停复选框不再出现 2px 外描边。
         type: class-toggle
         default: false
     -
         id: grp-cb-baseline
-        title: Baseline style · exclusive
-        title.zh: Baseline 风格 · 专属
-        description: Only applies when Checkbox style = Baseline.
-        description.zh: 仅在复选框样式选择「Baseline 风格」时生效。
+        title: Baseline 风格 · 专属
+        description: 仅在复选框样式选择「Baseline 风格」时生效。
         type: heading
         level: 5
         collapsed: true
     -
         id: bln-accent-off
-        title: Use accent color for settings toggles
-        title.zh: 关闭设置页开关的主题绿
-        description: Turn on to make toggles in settings use the theme accent color instead of theme green.
-        description.zh: 开启后设置页等处的开关恢复使用主题强调色。
+        title: 关闭设置页开关的主题绿
+        description: 开启后设置页等处的开关恢复使用主题强调色。
         type: class-toggle
         default: false
     -
         id: grp-table
-        title: Tables
-        title.zh: 表格
+        title: 表格
         type: heading
         level: 3
         collapsed: true
     -
         id: table-style
-        title: Table Style
-        title.zh: 表格样式
-        description: Choose the table style.
-        description.zh: 选择表格样式
+        title: 表格样式
+        description: 选择表格样式
         type: class-select
         allowEmpty: false
         default: tableplus-default
         options:
           -
-            label: Default 默认
+            label: 默认
             value: tableplus-default
           -
-            label: 无边框 · Borderless
+            label: 无边框
             value: tableplus-borderless
           -
-            label: 三线表 · Three-line
+            label: 三线表
             value: tableplus-academic
     -
         id: table-zebra
-        title: Zebra rows
-        title.zh: 表格奇偶行
+        title: 表格奇偶行
         type: class-toggle
         default: true
     -
         id: table-hover
-        title: Row hover highlight
-        title.zh: 表格悬停加深
+        title: 表格悬停加深
         type: class-toggle
         default: true
     -
         id: table-thead-font-size
-        title: Header font size
-        title.zh: 表头字体大小
+        title: 表头字体大小
         type: variable-number
         default: 14
         format: px
     -
         id: table-thead-font-color
-        title: Header font color
-        title.zh: 表头字体颜色
+        title: 表头字体颜色
         type: variable-themed-color
         format: hex
         default-light: "#666666"
         default-dark: "#aaaaaa"
     -
         id: table-thead-background-color
-        title: Header background
-        title.zh: 表头背景颜色
+        title: 表头背景颜色
         type: variable-themed-color
         format: hex
         default-light: "#ebedf0"
         default-dark: "#2a2a2a"
     -
         id: grp-callout
-        title: Callouts
-        title.zh: Callouts
-        description: Appearance of callouts.
-        description.zh: callout 的外观风格。
+        title: 标注框
+        description: callout 的外观风格。
         type: heading
         level: 3
         collapsed: true
     -
         id: callout-style
-        title: Style
-        title.zh: 样式
-        description: Choose the callout style.
-        description.zh: 选择标注样式
+        title: 样式
+        description: 选择标注样式
         type: class-select
         allowEmpty: false
         default: callout-default
         options:
           -
-            label: Default 默认
+            label: 默认
             value: callout-default
           -
-            label: Pastel
+            label: 柔和
             value: callout-pastel
           -
-            label: Outlined
+            label: 描边
             value: callout-outlined
           -
-            label: Sleek
+            label: 简约
             value: callout-sleek
     -
         id: outlined-border-opacity
-        title: Border opacity
-        title.zh: 边框不透明度
-        description: Density of the outline in the Outlined style (0 invisible ~ 1 solid). Only applies when Style = Outlined.
-        description.zh: Outlined 风格描边线条的浓淡（0 隐形 ~ 1 实色）。仅「样式 = Outlined」时生效。
+        title: 边框不透明度
+        description: Outlined 风格描边线条的浓淡（0 隐形 ~ 1 实色）。仅「样式 = Outlined」时生效。
         type: variable-number-slider
         default: 0.5
         min: 0
@@ -14915,546 +14639,443 @@ settings:
         format: ""
     -
         id: grp-heading
-        title: Headings
-        title.zh: 标题
-        description: Appearance of headings, plus shared size / weight / divider options.
-        description.zh: 标题的外观风格，以及字号 / 字重 / 分隔线等通用参数。
+        title: 标题
+        description: 标题的外观风格，以及字号 / 字重 / 分隔线等通用参数。
         type: heading
         level: 3
         collapsed: true
     -
         id: heading-style
-        title: Heading style
-        title.zh: 标题风格
-        description: Choose the heading appearance style.
-        description.zh: 选择标题的外观风格。
+        title: 标题风格
+        description: 选择标题的外观风格。
         type: class-select
         allowEmpty: false
         default: heading-default
         options:
           -
-            label: 默认 · Default
+            label: 默认
             value: heading-default
           -
-            label: 渐变标题 · Gradient
+            label: 渐变标题
             value: heading-gradient
           -
-            label: 强调标题 · Accent
+            label: 强调标题
             value: heading-accent
           -
-            label: 多彩标题 · Colorful
+            label: 多彩标题
             value: heading-colorful
     -
         id: head-common
-        title: Common heading options
-        title.zh: 通用标题参数
-        description: Shared by all four heading styles. Leave blank to keep each style's own defaults.
-        description.zh: 四套标题风格共用。留空则各风格保持自己的默认值。
+        title: 通用标题参数
+        description: 四套标题风格共用。留空则各风格保持自己的默认值。
         type: heading
         level: 4
         collapsed: false
     -
         id: head-level-1
-        title: Heading 1
-        title.zh: 一级标题
+        title: 一级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: head-h1-size
-        title: Font size
-        title.zh: 字号
-        description: "Accepts any CSS font-size value, e.g. 1.6em or 24px. Leave blank for each style's default: Default/Gradient 1.618em, Accent 1.5em, Colorful 2.125em."
-        description.zh: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.618em、强调 1.5em、多彩 2.125em。
+        title: 字号
+        description: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.618em、强调 1.5em、多彩 2.125em。
         type: variable-text
         default: ""
     -
         id: head-h1-weight
-        title: Font weight
-        title.zh: 字重
-        description: "Accepts 100–900. Leave blank for each style's default: Default/Gradient/Accent 700, Colorful 500."
-        description.zh: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变/强调 700、多彩 500。
+        title: 字重
+        description: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变/强调 700、多彩 500。
         type: variable-text
         default: ""
     -
         id: h1-divider-on
-        title: Show divider
-        title.zh: 启用分隔线
-        description: Shows a gradient divider below headings; shared by all four heading styles.
-        description.zh: 在标题下方显示一条渐变分隔线，四套标题风格通用。
+        title: 启用分隔线
+        description: 在标题下方显示一条渐变分隔线，四套标题风格通用。
         type: class-toggle
         default: false
     -
         id: head-level-2
-        title: Heading 2
-        title.zh: 二级标题
+        title: 二级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: head-h2-size
-        title: Font size
-        title.zh: 字号
-        description: "Accepts any CSS font-size value, e.g. 1.6em or 24px. Leave blank for each style's default: Default/Gradient 1.462em, Accent 1.425em, Colorful 1.625em."
-        description.zh: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.462em、强调 1.425em、多彩 1.625em。
+        title: 字号
+        description: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.462em、强调 1.425em、多彩 1.625em。
         type: variable-text
         default: ""
     -
         id: head-h2-weight
-        title: Font weight
-        title.zh: 字重
-        description: "Accepts 100–900. Leave blank for each style's default: Default/Gradient 600, Accent 675, Colorful 500."
-        description.zh: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 675、多彩 500。
+        title: 字重
+        description: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 675、多彩 500。
         type: variable-text
         default: ""
     -
         id: h2-divider-on
-        title: Show divider
-        title.zh: 启用分隔线
-        description: Shows a gradient divider below headings.
-        description.zh: 在标题下方显示一条渐变分隔线。
+        title: 启用分隔线
+        description: 在标题下方显示一条渐变分隔线。
         type: class-toggle
         default: false
     -
         id: head-level-3
-        title: Heading 3
-        title.zh: 三级标题
+        title: 三级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: head-h3-size
-        title: Font size
-        title.zh: 字号
-        description: "Accepts any CSS font-size value, e.g. 1.6em or 24px. Leave blank for each style's default: Default/Gradient 1.318em, Accent 1.35em, Colorful 1.375em."
-        description.zh: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.318em、强调 1.35em、多彩 1.375em。
+        title: 字号
+        description: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.318em、强调 1.35em、多彩 1.375em。
         type: variable-text
         default: ""
     -
         id: head-h3-weight
-        title: Font weight
-        title.zh: 字重
-        description: "Accepts 100–900. Leave blank for each style's default: Default/Gradient 600, Accent 650, Colorful 500."
-        description.zh: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 650、多彩 500。
+        title: 字重
+        description: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 650、多彩 500。
         type: variable-text
         default: ""
     -
         id: h3-divider-on
-        title: Show divider
-        title.zh: 启用分隔线
-        description: Shows a gradient divider below headings.
-        description.zh: 在标题下方显示一条渐变分隔线。
+        title: 启用分隔线
+        description: 在标题下方显示一条渐变分隔线。
         type: class-toggle
         default: false
     -
         id: head-level-4
-        title: Heading 4
-        title.zh: 四级标题
+        title: 四级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: head-h4-size
-        title: Font size
-        title.zh: 字号
-        description: "Accepts any CSS font-size value, e.g. 1.6em or 24px. Leave blank for each style's default: Default/Gradient 1.188em, Accent 1.275em, Colorful 1.25em."
-        description.zh: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.188em、强调 1.275em、多彩 1.25em。
+        title: 字号
+        description: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.188em、强调 1.275em、多彩 1.25em。
         type: variable-text
         default: ""
     -
         id: head-h4-weight
-        title: Font weight
-        title.zh: 字重
-        description: "Accepts 100–900. Leave blank for each style's default: Default/Gradient 600, Accent 625, Colorful 500."
-        description.zh: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 625、多彩 500。
+        title: 字重
+        description: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 625、多彩 500。
         type: variable-text
         default: ""
     -
         id: h4-divider-on
-        title: Show divider
-        title.zh: 启用分隔线
-        description: Shows a gradient divider below headings.
-        description.zh: 在标题下方显示一条渐变分隔线。
+        title: 启用分隔线
+        description: 在标题下方显示一条渐变分隔线。
         type: class-toggle
         default: false
     -
         id: head-level-5
-        title: Heading 5
-        title.zh: 五级标题
+        title: 五级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: head-h5-size
-        title: Font size
-        title.zh: 字号
-        description: "Accepts any CSS font-size value, e.g. 1.6em or 24px. Leave blank for each style's default: Default/Gradient 1.076em, Accent 1.2em, Colorful 1.125em."
-        description.zh: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.076em、强调 1.2em、多彩 1.125em。
+        title: 字号
+        description: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1.076em、强调 1.2em、多彩 1.125em。
         type: variable-text
         default: ""
     -
         id: head-h5-weight
-        title: Font weight
-        title.zh: 字重
-        description: "Accepts 100–900. Leave blank for each style's default: Default/Gradient/Accent 600, Colorful 500."
-        description.zh: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变/强调 600、多彩 500。
+        title: 字重
+        description: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变/强调 600、多彩 500。
         type: variable-text
         default: ""
     -
         id: h5-divider-on
-        title: Show divider
-        title.zh: 启用分隔线
-        description: Shows a gradient divider below headings.
-        description.zh: 在标题下方显示一条渐变分隔线。
+        title: 启用分隔线
+        description: 在标题下方显示一条渐变分隔线。
         type: class-toggle
         default: false
     -
         id: head-level-6
-        title: Heading 6
-        title.zh: 六级标题
+        title: 六级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: head-h6-size
-        title: Font size
-        title.zh: 字号
-        description: "Accepts any CSS font-size value, e.g. 1.6em or 24px. Leave blank for each style's default: Default/Gradient 1em, Accent/Colorful 1.125em."
-        description.zh: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1em、强调/多彩 1.125em。
+        title: 字号
+        description: 接受任何 CSS font-size 值，例如 1.6em 或 24px。留空则用各风格默认值：默认/渐变 1em、强调/多彩 1.125em。
         type: variable-text
         default: ""
     -
         id: head-h6-weight
-        title: Font weight
-        title.zh: 字重
-        description: "Accepts 100–900. Leave blank for each style's default: Default/Gradient 600, Accent 575, Colorful 500."
-        description.zh: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 575、多彩 500。
+        title: 字重
+        description: 接受 100 到 900 的数值。留空则用各风格默认值：默认/渐变 600、强调 575、多彩 500。
         type: variable-text
         default: ""
     -
         id: h6-divider-on
-        title: Show divider
-        title.zh: 启用分隔线
-        description: Shows a gradient divider below headings.
-        description.zh: 在标题下方显示一条渐变分隔线。
+        title: 启用分隔线
+        description: 在标题下方显示一条渐变分隔线。
         type: class-toggle
         default: false
     -
         id: accent-headings
-        title: Accent headings · exclusive
-        title.zh: 强调标题 · 专属
-        description: Only applies when Heading style = Accent headings.
-        description.zh: 仅在标题风格选择「强调标题」时生效。
+        title: 强调标题 · 专属
+        description: 仅在标题风格选择「强调标题」时生效。
         type: heading
         level: 4
         collapsed: true
     -
         id: collapse-icon-restore
-        title: Restore fold icon before headings
-        title.zh: 还原标题前的折叠图标
-        description: When off, uses the numeric-style fold icon.
-        description.zh: 关闭后使用数字样式的折叠图标。
+        title: 还原标题前的折叠图标
+        description: 关闭后使用数字样式的折叠图标。
         type: class-toggle
         default: false
     -
         id: heading-indicator-off
-        title: Remove heading indicator
-        title.zh: 移除标题左侧的指示器
-        description: Removes the accent vertical bar and indent on the left of headings.
-        description.zh: 关闭标题左侧的强调色竖条与缩进。
+        title: 移除标题左侧的指示器
+        description: 关闭标题左侧的强调色竖条与缩进。
         type: class-toggle
         default: false
     -
         id: accent-level-1-headings
-        title: Heading 1
-        title.zh: 一级标题
+        title: 一级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: accent-h1-accent-color
-        title: Accent color
-        title.zh: 强调色
-        description: Used for the left bar, divider, and fold icon. Leave blank to use theme colors.
-        description.zh: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
+        title: 强调色
+        description: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
         type: variable-themed-color
         format: hex
     -
         id: h1-color-select
-        title: Heading text color
-        title.zh: 标题文字颜色
+        title: 标题文字颜色
         type: class-select
         allowEmpty: false
         default: h1-color-default
         options:
           -
-            label: 跟随正文 · Follow text
+            label: 跟随正文
             value: h1-color-default
           -
-            label: 使用强调色 · Accent
+            label: 使用强调色
             value: h1-color-designated
     -
         id: accent-level-2-headings
-        title: Heading 2
-        title.zh: 二级标题
+        title: 二级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: accent-h2-accent-color
-        title: Accent color
-        title.zh: 强调色
-        description: Used for the left bar, divider, and fold icon. Leave blank to use theme colors.
-        description.zh: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
+        title: 强调色
+        description: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
         type: variable-themed-color
         format: hex
     -
         id: h2-color-select
-        title: Heading text color
-        title.zh: 标题文字颜色
+        title: 标题文字颜色
         type: class-select
         allowEmpty: false
         default: h2-color-default
         options:
           -
-            label: 跟随正文 · Follow text
+            label: 跟随正文
             value: h2-color-default
           -
-            label: 使用强调色 · Accent
+            label: 使用强调色
             value: h2-color-designated
     -
         id: accent-level-3-headings
-        title: Heading 3
-        title.zh: 三级标题
+        title: 三级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: accent-h3-accent-color
-        title: Accent color
-        title.zh: 强调色
-        description: Used for the left bar, divider, and fold icon. Leave blank to use theme colors.
-        description.zh: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
+        title: 强调色
+        description: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
         type: variable-themed-color
         format: hex
     -
         id: h3-color-select
-        title: Heading text color
-        title.zh: 标题文字颜色
+        title: 标题文字颜色
         type: class-select
         allowEmpty: false
         default: h3-color-default
         options:
           -
-            label: 跟随正文 · Follow text
+            label: 跟随正文
             value: h3-color-default
           -
-            label: 使用强调色 · Accent
+            label: 使用强调色
             value: h3-color-designated
     -
         id: accent-level-4-headings
-        title: Heading 4
-        title.zh: 四级标题
+        title: 四级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: accent-h4-accent-color
-        title: Accent color
-        title.zh: 强调色
-        description: Used for the left bar, divider, and fold icon. Leave blank to use theme colors.
-        description.zh: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
+        title: 强调色
+        description: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
         type: variable-themed-color
         format: hex
     -
         id: h4-color-select
-        title: Heading text color
-        title.zh: 标题文字颜色
+        title: 标题文字颜色
         type: class-select
         allowEmpty: false
         default: h4-color-default
         options:
           -
-            label: 跟随正文 · Follow text
+            label: 跟随正文
             value: h4-color-default
           -
-            label: 使用强调色 · Accent
+            label: 使用强调色
             value: h4-color-designated
     -
         id: accent-level-5-headings
-        title: Heading 5
-        title.zh: 五级标题
+        title: 五级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: accent-h5-accent-color
-        title: Accent color
-        title.zh: 强调色
-        description: Used for the left bar, divider, and fold icon. Leave blank to use theme colors.
-        description.zh: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
+        title: 强调色
+        description: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
         type: variable-themed-color
         format: hex
     -
         id: h5-color-select
-        title: Heading text color
-        title.zh: 标题文字颜色
+        title: 标题文字颜色
         type: class-select
         allowEmpty: false
         default: h5-color-default
         options:
           -
-            label: 跟随正文 · Follow text
+            label: 跟随正文
             value: h5-color-default
           -
-            label: 使用强调色 · Accent
+            label: 使用强调色
             value: h5-color-designated
     -
         id: accent-level-6-headings
-        title: Heading 6
-        title.zh: 六级标题
+        title: 六级标题
         type: heading
         level: 5
         collapsed: true
     -
         id: accent-h6-accent-color
-        title: Accent color
-        title.zh: 强调色
-        description: Used for the left bar, divider, and fold icon. Leave blank to use theme colors.
-        description.zh: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
+        title: 强调色
+        description: 用于左侧竖条、分隔线与折叠图标。留空则使用主题配色。
         type: variable-themed-color
         format: hex
     -
         id: h6-color-select
-        title: Heading text color
-        title.zh: 标题文字颜色
+        title: 标题文字颜色
         type: class-select
         allowEmpty: false
         default: h6-color-default
         options:
           -
-            label: 跟随正文 · Follow text
+            label: 跟随正文
             value: h6-color-default
           -
-            label: 使用强调色 · Accent
+            label: 使用强调色
             value: h6-color-designated
     -
         id: grp-inline-title
-        title: Inline title
-        title.zh: 页内标题
-        description: Style of the note title shown at the top of the note.
-        description.zh: 笔记标题（页内标题）的样式。
+        title: 页内标题
+        description: 笔记标题（页内标题）的样式。
         type: heading
         level: 3
         collapsed: true
     -
         id: head-inline-title-size
-        title: Font size
-        title.zh: 字号
-        description: "Accepts any CSS font-size value. Leave blank to follow Heading 1: Default/Gradient 1.618em, Accent 1.5em, Colorful 2.125em."
-        description.zh: 接受任何 CSS font-size 值。留空则跟随一级标题：默认/渐变 1.618em、强调 1.5em、多彩 2.125em。
+        title: 字号
+        description: 接受任何 CSS font-size 值。留空则跟随一级标题：默认/渐变 1.618em、强调 1.5em、多彩 2.125em。
         type: variable-text
         default: ""
     -
         id: head-inline-title-weight
-        title: Font weight
-        title.zh: 字重
-        description: "Accepts 100–900. Leave blank to follow Heading 1: Default/Gradient/Accent 700, Colorful 500."
-        description.zh: 接受 100 到 900 的数值。留空则跟随一级标题：默认/渐变/强调 700、多彩 500。
+        title: 字重
+        description: 接受 100 到 900 的数值。留空则跟随一级标题：默认/渐变/强调 700、多彩 500。
         type: variable-text
         default: ""
     -
         id: head-inline-title-color
-        title: Text color
-        title.zh: 文字颜色
-        description: Leave blank to follow the Heading 1 color.
-        description.zh: 留空则跟随一级标题的颜色。
+        title: 文字颜色
+        description: 留空则跟随一级标题的颜色。
         type: variable-themed-color
         format: hex
     -
         id: inline-title-divider
-        title: Show divider
-        title.zh: 显示分隔线
-        description: Shows a divider below the inline title.
-        description.zh: 在页内标题下方显示一条分隔线。
+        title: 显示分隔线
+        description: 在页内标题下方显示一条分隔线。
         type: class-toggle
         default: false
     -
         id: grp-modal-interaction
-        title: Modals & interaction
-        title.zh: 弹窗与交互
-        description: Appearance and feel of the command palette, context menus, and page preview popovers.
-        description.zh: 命令面板、右键菜单与页面预览框这几类弹层的外观与手感。
+        title: 弹窗与交互
+        description: 命令面板、右键菜单与页面预览框这几类弹层的外观与手感。
         type: heading
         level: 2
         collapsed: true
     -
         id: grp-popover
-        title: Command palette
-        title.zh: 命令面板
+        title: 命令面板
         type: heading
         level: 3
         collapsed: true
     -
         id: prompt-width
-        title: Command palette width
-        title.zh: 命令面板宽度
-        description: Width of the command palette popup.
-        description.zh: 命令面板弹出框宽度
+        title: 命令面板宽度
+        description: 命令面板弹出框宽度
         type: variable-number
         default: 700
         format: px
     -
         id: prompt-text
-        title: Palette text color
-        title.zh: 面板文字色
-        description: Base color for item text in the command palette and quick switcher. Matched keywords are unaffected (they use the two highlight colors below). Follows body text color when unset.
-        description.zh: 命令面板 / 快速切换器里条目文字的基线颜色。命中的关键词不受影响（由下面两个高亮色控制）。未设置时跟随正文色。
+        title: 面板文字色
+        description: 命令面板 / 快速切换器里条目文字的基线颜色。命中的关键词不受影响（由下面两个高亮色控制）。未设置时跟随正文色。
         type: variable-themed-color
         format: hex
         default-light: "#000000"
         default-dark: "#ffffff"
     -
         id: cmd-selected-bg
-        title: Selected row background
-        title.zh: 选中行背景色
+        title: 选中行背景色
         type: variable-themed-color
         format: hex
         default-light: "#d9d9d9"
         default-dark: "#3a3a3a"
     -
         id: cmd-selected-text
-        title: Selected row highlight color
-        title.zh: 选中行高亮文字色
-        description: "Color of matched keywords in the currently selected row of the command palette / quick switcher. Defaults: light #087C26, dark #0EEA29 — the selected row has a green tint, so light mode needs a darker green to stay readable."
-        description.zh: "命令面板 / 快速切换器里，**当前选中行**中命中的关键词颜色。默认亮色 #087C26 / 暗色 #0EEA29（选中行是绿淡染底，亮色需压深才看得清）。"
+        title: 选中行高亮文字色
+        description: "命令面板 / 快速切换器里，**当前选中行**中命中的关键词颜色。默认亮色 #087C26 / 暗色 #0EEA29（选中行是绿淡染底，亮色需压深才看得清）。"
         type: variable-themed-color
         format: hex
         default-light: "#087C26"
         default-dark: "#0EEA29"
     -
         id: cmd-highlight
-        title: Normal highlight color
-        title.zh: 普通高亮文字色
-        description: Color of matched keywords in non-selected rows of the command palette / quick switcher.
-        description.zh: 命令面板 / 快速切换器里**未选中行**的命中关键词颜色。
+        title: 普通高亮文字色
+        description: 命令面板 / 快速切换器里**未选中行**的命中关键词颜色。
         type: variable-themed-color
         format: hex
         default-light: "#0a8b27"
         default-dark: "#6fba78"
     -
         id: grp-menu
-        title: Menus
-        title.zh: 菜单
+        title: 菜单
         type: heading
         level: 3
         collapsed: true
     -
         id: menu-glass-alpha
-        title: Menu background opacity
-        title.zh: 菜单背景不透明度
-        description: Glass density behind context and popup menus. 1 = solid, lower = more transparent. Below 0.6 the note behind shows through and clashes with menu text; 0.68–0.85 recommended.
-        description.zh: 右键菜单 / 弹出菜单的玻璃底浓度。1 = 实色，越小越透。菜单低于 0.6 后，正文会从菜单里透出来跟菜单文字打架。建议 0.68 – 0.85。
+        title: 菜单背景不透明度
+        description: 右键菜单 / 弹出菜单的玻璃底浓度。1 = 实色，越小越透。菜单低于 0.6 后，正文会从菜单里透出来跟菜单文字打架。建议 0.68 – 0.85。
         type: variable-number-slider
         default: 0.72
         min: 0
@@ -15462,29 +15083,25 @@ settings:
         step: 0.02
     -
         id: grp-pop
-        title: Page preview
-        title.zh: 页面预览框
+        title: 页面预览框
         type: heading
         level: 3
         collapsed: true
     -
         id: popover-width
-        title: Preview width
-        title.zh: 预览框宽度
+        title: 预览框宽度
         type: variable-number
         default: 750
         format: px
     -
         id: popover-height
-        title: Preview height
-        title.zh: 预览框高度
+        title: 预览框高度
         type: variable-number
         default: 500
         format: px
     -
         id: popover-scale
-        title: Preview scale
-        title.zh: 预览框缩放
+        title: 预览框缩放
         type: variable-number-slider
         default: 0.85
         min: 0.5
@@ -15492,84 +15109,69 @@ settings:
         step: 0.05
     -
         id: popover-bg-color
-        title: Preview background color
-        title.zh: 预览框背景色
+        title: 预览框背景色
         type: variable-themed-color
         format: hex
         default-light: "#f6f6f6"
         default-dark: "#1e1e1e"
     -
         id: grp-core-views
-        title: Core views & components
-        title.zh: 核心视图与组件
-        description: Display options for the properties panel and Bases.
-        description.zh: 属性面板与 Bases 数据库这两个核心视图组件的显示方式。
+        title: 核心视图与组件
+        description: 属性面板与 Bases 数据库这两个核心视图组件的显示方式。
         type: heading
         level: 2
         collapsed: true
     -
         id: grp-properties
-        title: Properties panel
-        title.zh: 属性面板
+        title: 属性面板
         type: heading
         level: 3
         collapsed: true
     -
         id: properties-2col
-        title: Two-column properties
-        title.zh: 属性两列显示
+        title: 属性两列显示
         type: class-toggle
         default: true
     -
         id: properties-right
-        title: Align properties right
-        title.zh: 文档属性靠右
+        title: 文档属性靠右
         type: class-toggle
         default: true
     -
         id: properties-collapse
-        title: Collapse properties, show on hover
-        title.zh: 属性折叠悬停显示
+        title: 属性折叠悬停显示
         type: class-toggle
         default: true
     -
         id: properties-dim
-        title: Dim property labels, highlight on hover
-        title.zh: 属性标题悬停高亮
-        description: When not collapsed, property labels are dimmed by default and highlighted on hover.
-        description.zh: 未折叠时，属性标题默认淡化，鼠标悬停时高亮
+        title: 属性标题悬停高亮
+        description: 未折叠时，属性标题默认淡化，鼠标悬停时高亮
         type: class-toggle
         default: true
     -
         id: hide-properties
-        title: Hide properties panel
-        title.zh: 隐藏属性面板
-        description: Hides the properties panel for all notes in Reading view.
-        description.zh: 开启后，在「阅读模式」下会隐藏全部笔记的属性面板
+        title: 隐藏属性面板
+        description: 开启后，在「阅读模式」下会隐藏全部笔记的属性面板
         type: class-toggle
         default: false
     -
         id: metadata-style
-        title: Properties style
-        title.zh: 属性样式
-        description: Choose the overall properties panel style (default keeps the Lifein look).
-        description.zh: 选择属性面板整体风格（默认保持 Lifein 外观）
+        title: 属性样式
+        description: 选择属性面板整体风格（默认保持 Lifein 外观）
         type: class-select
         allowEmpty: false
         default: metadata-default
         options:
-          - label: 默认 · Default
+          - label: 默认
             value: metadata-default
-          - label: Block
+          - label: 块状
             value: metadata-block
-          - label: Card
+          - label: 卡片
             value: metadata-cupertino
     -
         id: metadata-key-color
-        title: Property name color
-        title.zh: 属性名颜色
-        description: Color of property names (theme green by default).
-        description.zh: 属性名的颜色（默认主题绿）
+        title: 属性名颜色
+        description: 属性名的颜色（默认主题绿）
         type: variable-themed-color
         opacity: false
         format: hex
@@ -15577,26 +15179,22 @@ settings:
         default-dark: '#78ba7e'
     -
         id: metadata-add-property
-        title: Add property button
-        title.zh: 添加属性按钮
-        description: Controls visibility of the Add property button.
-        description.zh: 控制「添加属性」按钮的可见性
+        title: 添加属性按钮
+        description: 控制「添加属性」按钮的可见性
         type: class-select
         allowEmpty: false
         default: metadata-add-property-hover
         options:
-          - label: 悬停淡入 · On hover (default)
+          - label: 悬停淡入
             value: metadata-add-property-hover
-          - label: 始终显示 · Always
+          - label: 始终显示
             value: metadata-add-property-always
-          - label: 隐藏 · Hidden
+          - label: 隐藏
             value: metadata-add-property-hidden
     -
         id: metadata-label-width-modifier
-        title: Property name width
-        title.zh: 属性名宽度
-        description: Scales the width of the property name column.
-        description.zh: 缩放属性名列的宽度
+        title: 属性名宽度
+        description: 缩放属性名列的宽度
         type: variable-number-slider
         default: 1
         min: 0.5
@@ -15604,93 +15202,75 @@ settings:
         step: 0.1
     -
         id: metadata-compact
-        title: Compact properties
-        title.zh: 紧凑属性
-        description: Removes spacing between properties.
-        description.zh: 移除属性之间的间距
+        title: 紧凑属性
+        description: 移除属性之间的间距
         type: class-toggle
         default: false
     -
         id: metadata-list-tags
-        title: Render lists as tags
-        title.zh: 列表显示为标签
-        description: Renders list-type property values as pill tags.
-        description.zh: 列表型属性值渲染为胶囊标签
+        title: 列表显示为标签
+        description: 列表型属性值渲染为胶囊标签
         type: class-toggle
         default: false
     -
         id: metadata-heading-off
-        title: Hide properties heading
-        title.zh: 隐藏属性标题
-        description: Hides the "Properties" heading.
-        description.zh: 隐藏「属性」标题
+        title: 隐藏属性标题
+        description: 隐藏「属性」标题
         type: class-toggle
         default: false
     -
         id: grp-bases
-        title: Bases
-        title.zh: Bases 数据库
+        title: Bases 数据库
         type: heading
         level: 3
         collapsed: true
     -
         id: bases-hide-header-icon
-        title: Hide column header icons
-        title.zh: 隐藏列标题图标
+        title: 隐藏列标题图标
         type: class-toggle
         default: true
     -
         id: bases-title-two-lines
-        title: Two-line card titles
-        title.zh: 卡片标题两行
+        title: 卡片标题两行
         type: class-toggle
         default: true
     -
         id: bases-show-delete-on-hover
-        title: Show delete button on hover
-        title.zh: 悬停显示删除按钮
+        title: 悬停显示删除按钮
         type: class-toggle
         default: true
     -
         id: bases-title-color
-        title: Card title color
-        title.zh: 卡片标题颜色
+        title: 卡片标题颜色
         type: variable-themed-color
         format: hex
         default-light: "#bb80f5"
         default-dark: "#bb80f5"
     -
         id: bases-ordered-list
-        title: Row numbers
-        title.zh: 行前序号
+        title: 行前序号
         type: class-toggle
         default: true
     -
         id: bases-zebra
-        title: Zebra rows
-        title.zh: 表格奇偶行
+        title: 表格奇偶行
         type: class-toggle
         default: true
     -
         id: bases-hover-clear
-        title: Clear image on hover
-        title.zh: 悬停图片清晰
+        title: 悬停图片清晰
         type: class-toggle
         default: true
     -
         id: bases-ultra-smooth
-        title: Reveal embedded table headers on hover
-        title.zh: 嵌入表悬停展开标题
-        description: "Only for embedded Bases tables: headers are hidden by default and slide down smoothly on hover."
-        description.zh: 仅对嵌入的 Bases 表格生效：默认隐藏表头，鼠标悬停时表头平滑下滑显示
+        title: 嵌入表悬停展开标题
+        description: 仅对嵌入的 Bases 表格生效：默认隐藏表头，鼠标悬停时表头平滑下滑显示
         type: class-toggle
         default: true
     -
         id: li-theme-info
-        title: About Lifein
-        title.zh: Lifein主题信息
-        description: "Lifein is not a theme that stops at a new color palette — it is a whole look-and-feel system for Obsidian that grows around your habits: layout geometry, sidebar, heading hierarchy, tables, properties, code blocks and common plugin styling, all adjustable from one panel — 225 options, 20 color presets, panel in Chinese and English. v2026.10"
-        description.zh: "Lifein 不是换一套配色就完事的主题，而是一整套按你的习惯调出来的 Obsidian 外观系统：布局形状、侧栏、标题层级、表格、属性面板、代码块与常用插件外观，都在同一个面板里可调——225 个选项、20 套配色、面板中英双语。v2026.10"
+        title: Lifein主题信息
+        description: "Lifein 不是换一套配色就完事的主题，而是一整套按你的习惯调出来的 Obsidian 外观系统：布局形状、侧栏、标题层级、表格、属性面板、代码块与常用插件外观，都在同一个面板里可调——225 个选项、20 套配色、面板中英双语。v2026.10"
         type: heading
         level: 2
         collapsed: false
@@ -15698,126 +15278,105 @@ settings:
         id: li-theme-links
         type: info-text
         markdown: true
-        description: <div class="styleSettingsButton li-info-primary"><a href="https://github.com/ichris007/Lifein-theme"><span class="styleSettingsButtonEmoji">⭐</span>GitHub repository</a></div><div class="styleSettingsButton"><a href="https://lifein.vip"><span class="styleSettingsButtonEmoji">📖</span>Docs &amp; more</a></div>
-        description.zh: <div class="styleSettingsButton li-info-primary"><a href="https://github.com/ichris007/Lifein-theme"><span class="styleSettingsButtonEmoji">⭐</span>GitHub 仓库</a></div><div class="styleSettingsButton"><a href="https://lifein.vip"><span class="styleSettingsButtonEmoji">📖</span>官网与资料</a></div>
+        description: <div class="styleSettingsButton li-info-primary"><a href="https://github.com/ichris007/Lifein-theme"><span class="styleSettingsButtonEmoji">⭐</span>GitHub 仓库</a></div><div class="styleSettingsButton"><a href="https://lifein.vip"><span class="styleSettingsButtonEmoji">📖</span>官网与资料</a></div>
 */
 
 /* @settings
 
-name: Lifein · Plugin styles
+name: Lifein · 插件样式
 id: lifein-plugins
 settings:
     -
         id: grp-dataview
-        title: Dataview
-        title.zh: Dataview
-        description: Header font size, color, and underline styling for Dataview query tables.
-        description.zh: Dataview 查询表格的表头字号、文字与下横线样式。
+        title: Dataview 表格
+        description: Dataview 查询表格的表头字号、文字与下横线样式。
         type: heading
         level: 2
         collapsed: true
     -
         id: dv-thead-font-size
-        title: Header font size
-        title.zh: 表头字体大小
+        title: 表头字体大小
         type: variable-number
         default: 14
         format: px
     -
         id: dv-thead-font-color
-        title: Header font color
-        title.zh: 表头字体颜色
+        title: 表头字体颜色
         type: variable-themed-color
         format: hex
         default-light: "#666666"
         default-dark: "#aaaaaa"
     -
         id: dv-thead-border-color
-        title: Header underline color
-        title.zh: 表头下横线颜色
-        description: Color of the divider under table headers.
-        description.zh: 表头底部分隔线的颜色
+        title: 表头下横线颜色
+        description: 表头底部分隔线的颜色
         type: variable-themed-color
         format: hex
         default-light: "#cccccc"
         default-dark: "#404040"
     -
         id: dv-thead-border-width
-        title: Header underline thickness
-        title.zh: 表头下横线粗细
+        title: 表头下横线粗细
         type: variable-number
         default: 2
         format: px
     -
         id: trim-cols
-        title: Trim Dataview column widths
-        title.zh: 精简 Dataview 列宽
-        description: Disables cell wrapping; long text is truncated with an ellipsis (from Minimal).
-        description.zh: 关闭表格单元格的自动换行，超长文本以省略号截断（来自 Minimal）。
+        title: 精简 Dataview 列宽
+        description: 关闭表格单元格的自动换行，超长文本以省略号截断（来自 Minimal）。
         type: class-toggle
         default: true
     -
         id: dataview-inline-lists
-        title: Inline lists in Dataview tables
-        title.zh: 表格内列表强制单行
-        description: Renders lists inside cells inline, comma-separated (from Minimal).
-        description.zh: 让单元格里的列表变成行内、以逗号分隔（来自 Minimal）。
+        title: 表格内列表强制单行
+        description: 让单元格里的列表变成行内、以逗号分隔（来自 Minimal）。
         type: class-toggle
         default: false
     -
         id: max-col-width
-        title: Dataview max column width
-        title.zh: Dataview 列最大宽度
-        description: Max cell width; accepts any CSS width such as 18em, 240px, none.
-        description.zh: 单元格的最大宽度，接受任意 CSS 宽度值，例如 18em、240px、none。
+        title: Dataview 列最大宽度
+        description: 单元格的最大宽度，接受任意 CSS 宽度值，例如 18em、240px、none。
         type: variable-text
         default: 18em
     -
         id: grp-dust
-        title: Dust Calendar
-        description: Colors, font sizes, compactness, and today-circle style for the Dust Calendar panel.
-        description.zh: Dust Calendar 日历面板的配色、字号、紧凑度与今日圆圈样式。
+        title: Dust Calendar 日历
+        description: Dust Calendar 日历面板的配色、字号、紧凑度与今日圆圈样式。
         type: heading
         level: 2
         collapsed: true
     -
         id: dust-calendar
-        title: Enable calendar styling
-        title.zh: 启用日历美化
+        title: 启用日历美化
         type: class-toggle
         default: true
     -
         id: grp-dust-color
-        title: Colors
-        title.zh: 颜色
+        title: 颜色
         type: heading
         level: 3
         collapsed: false
     -
         id: cal-main-color
-        title: Main color
-        title.zh: 主色调
+        title: 主色调
         type: variable-color
         format: hex
         default: '#708090'
     -
         id: cal-week-color
-        title: Week number color
-        title.zh: 周数颜色
+        title: 周数颜色
         type: variable-color
         format: hex
         default: '#999999'
     -
         id: grp-dust-font
-        title: Font sizes
-        title.zh: 字号
+        title: 字号
         type: heading
         level: 3
         collapsed: false
     -
         id: cal-day-font-size
-        title: Day font size
-        title.zh: 日期字号
+        title: 日期字号
         type: variable-number-slider
         default: 13
         min: 8
@@ -15826,8 +15385,7 @@ settings:
         format: 'px'
     -
         id: cal-lunar-font-size
-        title: Lunar date font size
-        title.zh: 农历字号
+        title: 农历字号
         type: variable-number-slider
         default: 9
         min: 6
@@ -15836,8 +15394,7 @@ settings:
         format: 'px'
     -
         id: cal-header-font-size
-        title: Header font size
-        title.zh: 表头字号
+        title: 表头字号
         type: variable-number-slider
         default: 12
         min: 8
@@ -15846,15 +15403,13 @@ settings:
         format: 'px'
     -
         id: grp-dust-compact
-        title: Compactness
-        title.zh: 紧凑度
+        title: 紧凑度
         type: heading
         level: 3
         collapsed: false
     -
         id: cal-panel-padding
-        title: Panel padding
-        title.zh: 面板内边距
+        title: 面板内边距
         type: variable-number-slider
         default: 5
         min: 0
@@ -15863,8 +15418,7 @@ settings:
         format: 'px'
     -
         id: cal-row-gap
-        title: Row gap
-        title.zh: 行间距
+        title: 行间距
         type: variable-number-slider
         default: 1.5
         min: 0
@@ -15873,8 +15427,7 @@ settings:
         format: 'px'
     -
         id: cal-header-gap
-        title: Header gap
-        title.zh: 表头间距
+        title: 表头间距
         type: variable-number-slider
         default: 2
         min: 0
@@ -15883,15 +15436,13 @@ settings:
         format: 'px'
     -
         id: grp-dust-circle
-        title: Circle & opacity
-        title.zh: 圆形与透明度
+        title: 圆形与透明度
         type: heading
         level: 3
         collapsed: false
     -
         id: cal-today-circle-size
-        title: Today circle size
-        title.zh: 今日圆圈
+        title: 今日圆圈
         type: variable-number-slider
         default: 1.6
         min: 1
@@ -15900,18 +15451,15 @@ settings:
         format: 'em'
     -
         id: cal-today-bg
-        title: Today background
-        title.zh: 今日日期背景色
-        description: Highlight background for the selected date (today by default). Defaults to the same color as the today circle (follows Main color); change it freely and use Reset on the right to restore.
-        description.zh: 日历中被选中日期（默认即今天）的高亮底色。默认与今日圆圈同色（跟随主色调）；不满意可自行改色，点右侧「重置」可恢复。
+        title: 今日日期背景色
+        description: 日历中被选中日期（默认即今天）的高亮底色。默认与今日圆圈同色（跟随主色调）；不满意可自行改色，点右侧「重置」可恢复。
         type: variable-color
         format: hex
         opacity: true
         default: '#708090'
     -
         id: cal-week-line-opacity
-        title: Grid line opacity
-        title.zh: 纵线透明度
+        title: 纵线透明度
         type: variable-number-slider
         default: 0.4
         min: 0
@@ -15920,8 +15468,7 @@ settings:
         format: ''
     -
         id: cal-day-opacity
-        title: Day opacity
-        title.zh: 日期透明度
+        title: 日期透明度
         type: variable-number-slider
         default: 0.7
         min: 0.2
@@ -15930,8 +15477,7 @@ settings:
         format: ''
     -
         id: cal-lunar-opacity
-        title: Lunar date opacity
-        title.zh: 农历透明度
+        title: 农历透明度
         type: variable-number-slider
         default: 0.5
         min: 0.1
@@ -15940,8 +15486,7 @@ settings:
         format: ''
     -
         id: cal-stat-dot-size
-        title: Dot size
-        title.zh: 圆点大小
+        title: 圆点大小
         type: variable-number-slider
         default: 4
         min: 2
@@ -15950,57 +15495,49 @@ settings:
         format: 'px'
     -
         id: grp-calendar-plugin
-        title: Calendar
-        description: Colors, font sizes, cell shape, and spacing for the Calendar plugin's calendar view.
-        description.zh: Calendar 插件日历视图的配色、字号、单元格形状与间距。
+        title: Calendar 日历
+        description: Calendar 插件日历视图的配色、字号、单元格形状与间距。
         type: heading
         level: 2
         collapsed: true
     -
         id: calendar-plugin
-        title: Enable calendar styling
-        title.zh: 启用日历美化
+        title: 启用日历美化
         type: class-toggle
         default: true
     -
         id: grp-cal-plugin-color
-        title: Colors
-        title.zh: 颜色
+        title: 颜色
         type: heading
         level: 3
         collapsed: false
     -
         id: mini-main
-        title: Main color
-        title.zh: 主色
+        title: 主色
         type: variable-color
         format: hex
         default: '#8a5cf5'
     -
         id: mini-weekend
-        title: Weekend header color
-        title.zh: 周末表头色
+        title: 周末表头色
         type: variable-color
         format: hex
         default: '#e0564f'
     -
         id: mini-weekday
-        title: Weekday header color
-        title.zh: 工作日表头色
+        title: 工作日表头色
         type: variable-color
         format: hex
         default: '#8a5cf5'
     -
         id: grp-cal-plugin-font
-        title: Font sizes
-        title.zh: 字号
+        title: 字号
         type: heading
         level: 3
         collapsed: false
     -
         id: mini-day-font-size
-        title: Day font size
-        title.zh: 日期字号
+        title: 日期字号
         type: variable-number-slider
         default: 13
         min: 8
@@ -16009,8 +15546,7 @@ settings:
         format: 'px'
     -
         id: mini-header-font-size
-        title: Header font size
-        title.zh: 表头字号
+        title: 表头字号
         type: variable-number-slider
         default: 12
         min: 8
@@ -16019,8 +15555,7 @@ settings:
         format: 'px'
     -
         id: mini-title-font-size
-        title: Title font size
-        title.zh: 标题字号
+        title: 标题字号
         type: variable-number-slider
         default: 14
         min: 8
@@ -16029,8 +15564,7 @@ settings:
         format: 'px'
     -
         id: mini-reset-font-size
-        title: Today button font size
-        title.zh: 今天按钮字号
+        title: 今天按钮字号
         type: variable-number-slider
         default: 12
         min: 8
@@ -16039,15 +15573,13 @@ settings:
         format: 'px'
     -
         id: grp-cal-plugin-shape
-        title: Shape
-        title.zh: 形状
+        title: 形状
         type: heading
         level: 3
         collapsed: false
     -
         id: mini-radius
-        title: Cell radius
-        title.zh: 单元格圆角
+        title: 单元格圆角
         type: variable-number-slider
         default: 6
         min: 0
@@ -16056,21 +15588,18 @@ settings:
         format: 'px'
     -
         id: mini-square
-        title: Square cells
-        title.zh: 方形单元格
+        title: 方形单元格
         type: class-toggle
         default: true
     -
         id: grp-cal-plugin-gap
-        title: Spacing
-        title.zh: 间距
+        title: 间距
         type: heading
         level: 3
         collapsed: false
     -
         id: mini-panel-padding
-        title: Panel padding
-        title.zh: 面板内边距
+        title: 面板内边距
         type: variable-number-slider
         default: 8
         min: 0
@@ -16079,142 +15608,110 @@ settings:
         format: 'px'
     -
         id: grp-tasks
-        title: Tasks
-        title.zh: Tasks 插件
-        description: Toolbar, task row compactness, and due-date text styling for Tasks query blocks.
-        description.zh: Tasks 查询块的工具条、任务行紧凑度与到期日文字样式。
+        title: Tasks 插件
+        description: Tasks 查询块的工具条、任务行紧凑度与到期日文字样式。
         type: heading
         level: 2
         collapsed: true
     -
         id: tasks-toolbar
-        title: Toolbar style
-        title.zh: 工具栏样式
-        description: "Compact search box and copy button: small radius, filter icon on the left, fade in on hover."
-        description.zh: 搜索框与复制按钮的紧凑外观——小圆角输入框、左侧滤镜图标、悬停淡入。
+        title: 工具栏样式
+        description: 搜索框与复制按钮的紧凑外观——小圆角输入框、左侧滤镜图标、悬停淡入。
         type: class-toggle
         default: true
     -
         id: tasks-row
-        title: Task row style
-        title.zh: 任务行样式
-        description: Checkbox pinned left, single-line truncation (expands on hover), tighter icon cluster on the right, colored priority borders, softened group headings, monochrome emoji via TasksMonoEmojis, and a theme-aware flatpickr popover.
-        description.zh: 复选框贴左定位、正文单行截断（悬停展开）、右侧图标簇收紧、优先级彩色边框、分组标题淡雅化、TasksMonoEmojis 单色 emoji、flatpickr 日历弹层跟随主题。
+        title: 任务行样式
+        description: 复选框贴左定位、正文单行截断（悬停展开）、右侧图标簇收紧、优先级彩色边框、分组标题淡雅化、TasksMonoEmojis 单色 emoji、flatpickr 日历弹层跟随主题。
         type: class-toggle
         default: true
     -
         id: tasks-due-pill
-        title: Due date pills
-        title.zh: 到期日文字
-        description: Replaces the date icon with text pills like "Due today / Due in 3 days / Over a week overdue", colored across six levels by proximity.
-        description.zh: 把日期 icon 换成「今天到期 / 3 天后到期 / 逾期超一周」等文字胶囊，按到期远近分六档配色。
+        title: 到期日文字
+        description: 把日期 icon 换成「今天到期 / 3 天后到期 / 逾期超一周」等文字胶囊，按到期远近分六档配色。
         type: class-toggle
         default: true
     -
         id: grp-quick-explorer
-        title: Quick Explorer
-        title.zh: Quick Explorer 弹出面板
-        description: "The Quick Explorer popup matches theme menus: selected = green tint, hover = neutral gray, icons inherit text color. Fixed styling, no toggle."
-        description.zh: Quick Explorer 弹出面板与主题菜单统一观感：选中=主题绿淡染、悬停=中性灰、图标随文字同色。固定样式，无开关。
+        title: Quick Explorer 弹出面板
+        description: Quick Explorer 弹出面板与主题菜单统一观感：选中=主题绿淡染、悬停=中性灰、图标随文字同色。固定样式，无开关。
         type: heading
         level: 2
         collapsed: true
     -
         id: grp-floating-headings
-        title: Floating Headings
-        title.zh: Floating Headings 面板
-        description: The Floating Headings collapse panel uses the same glass as the theme sidebar, green selection, and a transparent filter field. Fixed styling, no knobs.
-        description.zh: Floating Headings 折叠/展开面板改用主题侧栏同款玻璃，选中项主题绿、筛选框透明融入。固定样式，无旋钮。
+        title: Floating Headings 面板
+        description: Floating Headings 折叠/展开面板改用主题侧栏同款玻璃，选中项主题绿、筛选框透明融入。固定样式，无旋钮。
         type: heading
         level: 2
         collapsed: true
     -
         id: grp-taskflow
-        title: TaskFlow
-        title.zh: TaskFlow 插件
-        description: TaskFlow follows the theme's light/dark mode and accent color. The four toggles below are fine-tuning; all off by default = full Lifein blend.
-        description.zh: TaskFlow随主题深浅色 / 强调色联动；以下 4 个开关为微调项，默认关闭 = 完全 Lifein 融合观感。
+        title: TaskFlow 插件
+        description: TaskFlow随主题深浅色 / 强调色联动；以下 4 个开关为微调项，默认关闭 = 完全 Lifein 融合观感。
         type: heading
         level: 2
         collapsed: true
     -
         id: tf-lifein-no-accent
-        title: Neutral gray primary buttons
-        title.zh: 主按钮用中性灰（不使用 Lifein 强调色）
-        description: Off by default = primary buttons, focus rings, and toggle tracks use the Lifein accent. On = TaskFlow's original near-black neutral.
-        description.zh: 默认关闭 = 主按钮、焦点环、开关轨道沿用 Lifein 主题强调色；开启后改回 TaskFlow 原本的近黑中性色。
+        title: 主按钮用中性灰（不使用 Lifein 强调色）
+        description: 默认关闭 = 主按钮、焦点环、开关轨道沿用 Lifein 主题强调色；开启后改回 TaskFlow 原本的近黑中性色。
         type: class-toggle
         default: false
     -
         id: tf-lifein-glass
-        title: Floating glass
-        title.zh: 悬浮毛玻璃效果
-        description: "Adds translucency and background blur to the view header, section cards, and settings cards for a Lifein floating feel. Glass needs content behind it: works best with TaskFlow in the sidebar or a split over the editor."
-        description.zh: 视图头部、分区卡片、设置卡片加半透明 + 背景模糊，贴近 Lifein 的漂浮质感。玻璃需要背后有内容才显色：TaskFlow 放侧栏或分屏时浮在编辑器上效果最好。
+        title: 悬浮毛玻璃效果
+        description: 视图头部、分区卡片、设置卡片加半透明 + 背景模糊，贴近 Lifein 的漂浮质感。玻璃需要背后有内容才显色：TaskFlow 放侧栏或分屏时浮在编辑器上效果最好。
         type: class-toggle
         default: false
     -
         id: tf-lifein-flat
-        title: Flat, no borders
-        title.zh: 去描边扁平化
-        description: Removes hairline borders from section cards, stat pills, and inputs, using color blocks alone for hierarchy (more minimal).
-        description.zh: 去掉分区卡片、统计胶囊、输入框的发丝描边，仅用色块区分层级（更极简）。
+        title: 去描边扁平化
+        description: 去掉分区卡片、统计胶囊、输入框的发丝描边，仅用色块区分层级（更极简）。
         type: class-toggle
         default: false
     -
         id: tf-lifein-original-radius
-        title: Keep TaskFlow's original radius
-        title.zh: 沿用 TaskFlow 原圆角
-        description: Off by default = radius follows the Lifein / Obsidian scale. On = TaskFlow's original 8 / 12 / 16px radius.
-        description.zh: 默认关闭 = 圆角跟随 Lifein / Obsidian 的圆角尺度；开启后改回 TaskFlow 原本的 8/12/16px 圆角。
+        title: 沿用 TaskFlow 原圆角
+        description: 默认关闭 = 圆角跟随 Lifein / Obsidian 的圆角尺度；开启后改回 TaskFlow 原本的 8/12/16px 圆角。
         type: class-toggle
         default: false
     -
         id: grp-kanban
-        title: Kanban
-        title.zh: Kanban 看板
-        description: "Kanban boards become cards in Lifein's surface system: columns and cards get raised surfaces, theme radius, subtle shadows, and chip-style count / date / tag elements."
-        description.zh: Kanban 看板按 Lifein 表面体系卡片化：列与卡片抬升表面层级、主题圆角与细阴影，计数 / 日期 / 标签 chip 化。
+        title: Kanban 看板
+        description: Kanban 看板按 Lifein 表面体系卡片化：列与卡片抬升表面层级、主题圆角与细阴影，计数 / 日期 / 标签 chip 化。
         type: heading
         level: 2
         collapsed: true
     -
         id: kb-lifein-style
-        title: Enable Kanban styling
-        title.zh: 开启看板美化
-        description: On = columns and cards use Lifein surfaces and theme radius; off (default) = the Kanban plugin's native style.
-        description.zh: 开启后列与卡片换用 Lifein 表面层级 + 主题圆角；关闭（默认）= Kanban 插件原生样式。
+        title: 开启看板美化
+        description: 开启后列与卡片换用 Lifein 表面层级 + 主题圆角；关闭（默认）= Kanban 插件原生样式。
         type: class-toggle
         default: false
     -
         id: grp-style-settings
-        title: Style Settings
-        title.zh: Style Settings
-        description: Appearance style and glass density of the Style Settings panel.
-        description.zh: Style Settings 插件面板的外观风格与玻璃浓度。
+        title: Style Settings 面板
+        description: Style Settings 插件面板的外观风格与玻璃浓度。
         type: heading
         level: 2
         collapsed: false
     -
         id: ss-style
-        title: Style Settings style
-        title.zh: Style Settings 样式
-        description: Choose the Style Settings panel style; Default is the plugin's own style, Lifein Glass enables the theme's styling.
-        description.zh: 选择 Style Settings 面板的风格；「默认」为插件自带样式，「Lifein玻璃拟态」启用主题定制
+        title: Style Settings 样式
+        description: 选择 Style Settings 面板的风格；「默认」为插件自带样式，「Lifein玻璃拟态」启用主题定制
         type: class-select
         allowEmpty: false
         default: ss-default
         options:
-          - label: 默认 · Plugin default
+          - label: 默认（插件默认）
             value: ss-default
-          - label: Lifein玻璃拟态
+          - label: Lifein 玻璃拟态
             value: ss-glass
     -
         id: ss-glass-alpha
-        title: Glass density
-        title.zh: 玻璃浓度
-        description: Floating strength of cards (shadow and border), 0–1; higher = cards float more visibly. Only applies with Lifein Glass.
-        description.zh: 玻璃浮起强度（卡片阴影与边框），0–1，越大卡片越「浮起」、越明显；仅在「Lifein玻璃拟态」下生效
+        title: 玻璃浓度
+        description: 玻璃浮起强度（卡片阴影与边框），0–1，越大卡片越「浮起」、越明显；仅在「Lifein玻璃拟态」下生效
         type: variable-number-slider
         default: 0.45
         min: 0
