@@ -12553,6 +12553,106 @@ body:not(.sidebar-tabs-underline):not(.sidebar-tabs-index):not(.sidebar-tabs-squ
   padding-top: 1px;
 }
 
+/* --------------------------------------------------------------------------
+   变体优先级修正（方角不方 / 激活卡无底色 / 圆角滑块失效）
+   --------------------------------------------------------------------------
+   Lifein 自身的侧栏标签规则特异度高于上面从 Minimal 移植的变体样式，会把它们盖掉：
+     · cup-tab-dot / cup-tab-fold 的胶囊圆角：
+       body:where(...):is(...):not(...) .mod-sidedock .workspace-tabs
+       .workspace-tab-header → (0,5,1)，圆角被写死成 --clickable-icon-radius；
+     · 基础侧栏规则：
+       .workspace-split.mod-left-split .mod-sidedock .workspace-tabs
+       .workspace-tab-header → (0,5,0)，同样写 --clickable-icon-radius；
+     · 基础激活态：
+       .workspace-split.mod-left-split .workspace .mod-sidedock
+       .workspace-tab-header.is-active → (0,6,0)，background-color: inherit /
+       box-shadow: none，把激活卡的底色和描边抹掉。
+   这些规则本是给默认档「现代紧凑」服务的（默认档不需要额外覆盖）；
+   一旦用户选了具体变体，就由下面这些更高特异度 + !important 的规则接管。
+   ⚠️ 不要动「现代紧凑」默认档，否则 cup-tab 的胶囊外观会被改掉。
+   -------------------------------------------------------------------------- */
+
+/* ① 圆角：Index round 跟随「Index round 圆角」滑块；方角类与 Underline 恒为 0 */
+body.sidebar-tabs-index .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header,
+body.sidebar-tabs-index .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header {
+  border-radius: var(--sidebar-tab-roundness, var(--radius-m, 8px)) var(--sidebar-tab-roundness, var(--radius-m, 8px)) 0 0 !important;
+}
+body.sidebar-tabs-square .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header,
+body.sidebar-tabs-square .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header,
+body.sidebar-tabs-plain-square .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header,
+body.sidebar-tabs-plain-square .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header,
+body.sidebar-tabs-underline .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header,
+body.sidebar-tabs-underline .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header {
+  border-radius: 0 !important;
+}
+
+/* ② 容器内层：去掉 cup-tab 的胶囊圆角 / 内边距 / 悬停底色，换回各变体自己的布局 */
+body.sidebar-tabs-index .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header-container-inner,
+body.sidebar-tabs-index .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header-container-inner,
+body.sidebar-tabs-square .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header-container-inner,
+body.sidebar-tabs-square .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header-container-inner {
+  padding: 1px var(--size-4-2) 0 !important;
+  margin: 6px 0 calc(var(--tab-outline-width) * -1) !important;
+  flex-grow: 1;
+  gap: 0;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+}
+body.sidebar-tabs-plain-square .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header-container-inner,
+body.sidebar-tabs-plain-square .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header-container-inner {
+  padding: 0 !important;
+  margin: 0 0 calc(var(--tab-outline-width) * -1) !important;
+  flex-grow: 1;
+  gap: 0;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+}
+body.sidebar-tabs-underline .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header-container-inner,
+body.sidebar-tabs-underline .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header-container-inner {
+  padding: 0 !important;
+  margin: 0 !important;
+  flex-grow: 1;
+  gap: 0;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+}
+body.sidebar-tabs-wide .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header-container-inner,
+body.sidebar-tabs-wide .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header-container-inner {
+  flex-grow: 1;
+  border: 1px solid var(--tab-outline-color) !important;
+  padding: 3px !important;
+  margin: 6px 8px 6px !important;
+  border-radius: 4px !important;
+  background-color: transparent !important;
+}
+
+/* ③ 激活卡片：Index round / Index square / Square 恢复底色 + 描边 + 文字色 */
+body.sidebar-tabs-index .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header.is-active,
+body.sidebar-tabs-index .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header.is-active,
+body.sidebar-tabs-square .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header.is-active,
+body.sidebar-tabs-square .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header.is-active,
+body.sidebar-tabs-plain-square .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header.is-active,
+body.sidebar-tabs-plain-square .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header.is-active {
+  background-color: var(--tab-background-active) !important;
+  box-shadow: var(--shadow-tab-ring) !important;
+  color: var(--tab-text-color-active) !important;
+}
+
+/* Square（方角方块）：无描边 —— 补上顶栏标签的描边宽度归零 */
+body.sidebar-tabs-plain-square .workspace-split.mod-left-split,
+body.sidebar-tabs-plain-square .workspace-split.mod-right-split {
+  --tab-outline-width: 0px;
+}
+
+/* ④ Underline：激活 / 悬停保持透明底，下划线由 .workspace-tab-header-inner 画 */
+body.sidebar-tabs-underline .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header.is-active,
+body.sidebar-tabs-underline .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header.is-active,
+body.sidebar-tabs-underline .workspace-split.mod-left-split .workspace-tabs .workspace-tab-header:hover,
+body.sidebar-tabs-underline .workspace-split.mod-right-split .workspace-tabs .workspace-tab-header:hover {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
 /* ==========================================================================
    Dataview 样式（表格 / 卡片视图 / 内联列表 / 日历 / 图表容器）
    --------------------------------------------------------------------------

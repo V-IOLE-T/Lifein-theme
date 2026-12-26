@@ -18,6 +18,30 @@ const BODY_CLASS = 'lifein-glass-global';
  */
 module.exports = class LifeinGlassTogglePlugin extends Plugin {
   async onload() {
+    // 本 Fork 附加：把 Style Settings 的界面语言固定为中文。
+    // 1) Style Settings 读的是 localStorage.language，必须在它加载前就写好，
+    //    否则首次打开面板仍然是英文提示。
+    // 2) Style Settings 自带的中文语言包缺少 "默认:" / "错误:" 两个键，
+    //    会让每一项的默认值提示显示成 "undefined"，这里做一次兜底修补。
+    try {
+      window.localStorage.setItem('language', 'zh');
+      // configDir 是相对路径（.obsidian），需要拼到 vault 绝对路径上
+      const basePath = this.app.vault.adapter.basePath || '';
+      const ssPath = basePath + '/' + this.app.vault.configDir + '/plugins/obsidian-style-settings/main.js';
+      const fs = require('fs');
+      if (fs.existsSync(ssPath)) {
+        const src = fs.readFileSync(ssPath, 'utf8');
+        const NEEDLE = 'Ci={"Default:":"\\u9ED8\\u8BA4\\uFF1A","Error:":"\\u9519\\u8BEF\\uFF1A",';
+        const REPL = 'Ci={"Default:":"\\u9ED8\\u8BA4\\uFF1A","Error:":"\\u9519\\u8BEF\\uFF1A","\\u9ED8\\u8BA4:":"\\u9ED8\\u8BA4\\uFF1A","\\u9519\\u8BEF:":"\\u9519\\u8BEF\\uFF1A",';
+        if (src.indexOf(REPL) === -1 && src.indexOf(NEEDLE) !== -1) {
+          fs.writeFileSync(ssPath, src.replace(NEEDLE, REPL));
+          new Notice('Lifein：已修复 Style Settings 中文语言包缺失的键');
+        }
+      }
+    } catch (e) {
+      // 语言修补失败不影响主题与切换功能
+    }
+
     const data = await this.loadData();
     this.globalGlass = !!(data && data.globalGlass);
 

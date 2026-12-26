@@ -20,6 +20,8 @@
 
 - **Removed the Lifein logo above the file explorer**: the brand banner at the top of the file list and its Style Settings options are gone (the New Tab brand page is kept).
 - **Style Settings fully localized to Chinese**: group headings, setting titles, descriptions, and dropdown options in both the theme and plugin-style blocks are now Chinese.
+- **Fixed the broken "Sidebar tab style" variants**: Lifein's own sidebar-tab rules outranked the six variants ported from Minimal, so square variants such as "Index square" were still drawn as rounded capsules and active tabs lost their card background. All six variants now work independently — round index cards follow the "Index round 圆角" slider, square variants are always 0 px, and active cards keep their fill and ring.
+- **Fixed missing keys in Style Settings' Chinese language pack**: the bundled pack lacks the `默认:` / `错误:` keys, which made every setting's default-value hint render as `undefined`. The companion plugin now switches the UI language to Chinese and backfills those two keys on startup.
 - **Added a "Glass mode" toggle button** to switch between two modes:
   - **Eye-friendly (default)**: glass applies only to sidebars, modals, and overlays; the main content area stays opaque for comfortable long reading;
   - **Global glass**: the main content area also gets the same frosted glass (semi-transparent + backdrop blur), letting the background image / wallpaper show through.
